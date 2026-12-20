@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+/* ─────────────────────────  DESIGN TOKENS  ─────────────────────────
+   Colors are CSS variables populated from giftData.theme in App.jsx,
+   so each customer's gift can carry its own palette.
+─────────────────────────────────────────────────────────────────── */
+@theme inline {
+  --color-ink: var(--c-ink);
+  --color-ink-soft: var(--c-ink-soft);
+  --color-ivory: var(--c-ivory);
+  --color-cream: var(--c-cream);
+  --color-rose: var(--c-rose);
+  --color-rose-soft: var(--c-rose-soft);
+  --color-gold: var(--c-gold);
+  --color-wine: var(--c-wine);
+
+  --font-serif: "Amiri", "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-sans: "IBM Plex Sans Arabic", "Tajawal", "Jost", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+:root {
+  --c-ink: #2c1a17;
+  --c-ink-soft: #6e5a52;
+  --c-ivory: #f8f3ec;
+  --c-cream: #f1e8dc;
+  --c-rose: #b98086;
+  --c-rose-soft: #e4c6c1;
+  --c-gold: #b08d57;
+  --c-wine: #5a1f2e;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  background-color: var(--c-ivory);
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--c-rose-soft);
+  color: var(--c-ink);
+}
+
+/* Paper grain overlay (very subtle) */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.2 0 0 0 0 0.1 0 0 0 0 0.08 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Editorial helpers
+   Arabic does not have letter case and wide letter-spacing breaks the
+   joined letters apart, so the eyebrow keeps its weight/tone but uses
+   normal Arabic spacing when the page is in RTL. */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+}
+
+:dir(ltr) .eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
+
+.serif-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+/* Arabic body / display copy is taller than the Latin original */
+:dir(rtl) body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+:dir(rtl) .serif-display {
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+/* Keep Latin numerals/option letters/quotebook titles in their own direction */
+.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+.hairline {
+  height: 1px;
+  background: color-mix(in srgb, var(--c-ink) 14%, transparent);
+}
+
+.paper {
+  background-color: color-mix(in srgb, var(--c-ivory) 88%, white);
+}
+
+/* Subtle custom scrollbar on desktop */
+@media (pointer: fine) {
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: var(--c-ivory); }
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--c-rose) 55%, var(--c-ivory));
+    border-radius: 999px;
+    border: 3px solid var(--c-ivory);
+  }
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 3D helpers for the envelope / letter flip */
+.preserve-3d { transform-style: preserve-3d; }
+.backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.perspective-1200 { perspective: 1200px; }
