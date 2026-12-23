@@ -1,7 +1,8 @@
+
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { X, Sparkles, Heart, RotateCcw } from 'lucide-react'
+import { X, Sparkles, RotateCcw } from 'lucide-react'
 import { EASE, viewportSoft } from '../utils/motion'
 import { useReducedMotion } from '../hooks/useReducedMotion'
 import { useLockBodyScroll } from '../hooks/useLockBodyScroll'
@@ -9,7 +10,8 @@ import { useCakeCelebration } from '../hooks/useCakeCelebration'
 import SectionWrapper from './SectionWrapper'
 import CakeStage from './CakeStage'
 
-const fillName = (text, name) => String(text ?? '').replace(/\{name\}/g, name ?? '')
+const fillName = (text, name) =>
+  String(text ?? '').replace(/\{name\}/g, name ?? '')
 
 function PartyBackdrop({ reduced }) {
   const stars = useMemo(
@@ -59,7 +61,12 @@ function PartyBackdrop({ reduced }) {
                   rotate: [s.rotate, s.rotate + 18, s.rotate],
                 }
           }
-          transition={{ duration: s.duration, repeat: Infinity, ease: 'easeInOut', delay: s.delay }}
+          transition={{
+            duration: s.duration,
+            repeat: Infinity,
+            ease: 'easeInOut',
+            delay: s.delay,
+          }}
         >
           <Sparkles size={s.size} strokeWidth={1.3} />
         </motion.span>
@@ -70,15 +77,32 @@ function PartyBackdrop({ reduced }) {
           key={`d-${i}`}
           className={`absolute rounded-full ${d.color} opacity-25`}
           style={{ left: d.left, top: d.top, width: d.size, height: d.size }}
-          animate={reduced ? undefined : { y: [0, -9, 0], opacity: [0.14, 0.35, 0.14] }}
-          transition={{ duration: d.duration, repeat: Infinity, ease: 'easeInOut', delay: d.delay }}
+          animate={
+            reduced
+              ? undefined
+              : { y: [0, -9, 0], opacity: [0.14, 0.35, 0.14] }
+          }
+          transition={{
+            duration: d.duration,
+            repeat: Infinity,
+            ease: 'easeInOut',
+            delay: d.delay,
+          }}
         />
       ))}
     </div>
   )
 }
 
-function GreetingDialog({ hidden, recipient, reduced, onClose, onReplay, replayLabel, doneLabel }) {
+function GreetingDialog({
+  hidden,
+  recipient,
+  reduced,
+  onClose,
+  onReplay,
+  replayLabel,
+  doneLabel,
+}) {
   const closeRef = useRef(null)
   const prevFocus = useRef(null)
 
@@ -91,6 +115,7 @@ function GreetingDialog({ hidden, recipient, reduced, onClose, onReplay, replayL
     const onKey = (e) => {
       if (e.key === 'Escape') onClose()
     }
+
     window.addEventListener('keydown', onKey)
 
     return () => {
@@ -99,13 +124,15 @@ function GreetingDialog({ hidden, recipient, reduced, onClose, onReplay, replayL
     }
   }, [onClose])
 
+  const certificateImage = `${import.meta.env.BASE_URL}images/Vintage%20Cat%20Celebration%20Certificate.png`
+
   return createPortal(
     <motion.div
       role="dialog"
       aria-modal="true"
       aria-label={fillName(hidden.title, recipient)}
       dir="rtl"
-      className="fixed inset-0 z-[100] flex items-center justify-center bg-[#230b12]/60 px-4 py-6 backdrop-blur-sm"
+      className="fixed inset-0 z-[100] flex items-center justify-center overflow-y-auto bg-[#230b12]/60 px-3 py-5 backdrop-blur-sm sm:px-5"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
@@ -113,47 +140,87 @@ function GreetingDialog({ hidden, recipient, reduced, onClose, onReplay, replayL
       onClick={onClose}
     >
       <motion.div
-        initial={reduced ? { opacity: 0 } : { opacity: 0, y: 20, scale: 0.96 }}
+        initial={
+          reduced
+            ? { opacity: 0 }
+            : { opacity: 0, y: 20, scale: 0.96 }
+        }
         animate={{ opacity: 1, y: 0, scale: 1 }}
-        exit={reduced ? { opacity: 0 } : { opacity: 0, y: 12, scale: 0.97 }}
-        transition={reduced ? { duration: 0.2 } : { type: 'spring', stiffness: 220, damping: 24 }}
+        exit={
+          reduced
+            ? { opacity: 0 }
+            : { opacity: 0, y: 12, scale: 0.97 }
+        }
+        transition={
+          reduced
+            ? { duration: 0.2 }
+            : { type: 'spring', stiffness: 220, damping: 24 }
+        }
         onClick={(e) => e.stopPropagation()}
-        className="relative w-full max-w-md overflow-hidden rounded-[30px] border border-gold/45 bg-ivory px-7 pb-8 pt-9 text-center shadow-[0_40px_90px_-30px_rgba(27,8,14,0.72)] sm:px-9"
+        className="relative my-auto w-full max-w-2xl overflow-hidden rounded-[28px] border border-gold/45 bg-ivory px-5 pb-6 pt-9 shadow-[0_40px_90px_-30px_rgba(27,8,14,0.72)] sm:px-8 sm:pb-8"
       >
+        {/* Close button */}
         <button
           ref={closeRef}
           type="button"
           onClick={onClose}
           aria-label={doneLabel ?? 'إغلاق'}
-          className="absolute left-4 top-4 z-10 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-gold/35 text-wine/80 transition-colors hover:bg-wine hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          className="absolute left-3 top-3 z-10 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-gold/35 bg-ivory/90 text-wine/80 transition-colors hover:bg-wine hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
         >
           <X size={16} strokeWidth={2} />
         </button>
 
+        {/* Greeting heading */}
         {hidden.eyebrow && (
-          <p className="eyebrow relative text-gold">{hidden.eyebrow}</p>
+          <p className="eyebrow relative text-center text-gold">
+            {hidden.eyebrow}
+          </p>
         )}
 
-        <h3 className="serif-display relative mt-2.5 text-[1.9rem] leading-snug text-wine sm:text-[2.25rem]">
+        <h3 className="serif-display relative mt-2 text-center text-[1.8rem] leading-snug text-wine sm:text-[2.2rem]">
           {fillName(hidden.title, recipient)}
         </h3>
 
-        <p className="relative mx-auto mt-4 max-w-xs font-serif text-lg italic leading-relaxed text-ink/90 sm:text-xl">
+        <p className="relative mx-auto mt-3 max-w-xs text-center font-serif text-base italic leading-relaxed text-ink/90 sm:text-lg">
           {fillName(hidden.message, recipient)}
         </p>
+
+        {/* Certificate image */}
+        <motion.div
+          initial={reduced ? false : { opacity: 0, y: 14, scale: 0.98 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{
+            duration: reduced ? 0 : 0.7,
+            ease: EASE,
+            delay: 0.15,
+          }}
+          className="relative mx-auto mt-6 w-full max-w-[520px]"
+        >
+          <img
+            src={certificateImage}
+            alt="شهادة الاحتفال"
+            draggable="false"
+            className="block h-auto max-h-[48vh] w-full rounded-md object-contain shadow-[0_12px_35px_rgba(61,22,32,0.14)]"
+          />
+        </motion.div>
 
         {(hidden.signature || hidden.signedBy) && (
           <div className="relative mt-5 flex flex-col items-center gap-0.5">
             {hidden.signature && (
-              <span className="font-serif text-xl italic text-wine">{hidden.signature}</span>
+              <span className="font-serif text-xl italic text-wine">
+                {hidden.signature}
+              </span>
             )}
             {hidden.signedBy && (
-              <span className="eyebrow text-[0.58rem] text-ink-soft/65">— {hidden.signedBy}</span>
+              <span className="eyebrow text-[0.58rem] text-ink-soft/65">
+                — {hidden.signedBy}
+              </span>
             )}
           </div>
         )}
 
-        <div className="relative mt-7 flex items-center justify-center gap-2.5">
+        {/* Actions */}
+        <div className="relative mt-6 flex flex-wrap items-center justify-center gap-2.5">
           <motion.button
             type="button"
             onClick={onReplay}
@@ -182,7 +249,14 @@ export default function BirthdayCakeSurprise({ cake }) {
   const reduced = useReducedMotion()
   const confettiRef = useRef(null)
   const cakeWrapRef = useRef(null)
-  const state = useCakeCelebration({ cake, reduced, confettiRef, cakeWrapRef })
+
+  const state = useCakeCelebration({
+    cake,
+    reduced,
+    confettiRef,
+    cakeWrapRef,
+  })
+
   const replayRef = useRef(state.replay)
   replayRef.current = state.replay
 
@@ -254,6 +328,7 @@ export default function BirthdayCakeSurprise({ cake }) {
             aria-hidden="true"
             className="pointer-events-none absolute left-1/2 top-1/2 h-[22rem] w-[22rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/15 blur-3xl"
           />
+
           <div className="relative mx-auto max-w-xl rounded-[36px] border border-gold/35 bg-ivory/80 px-3 pb-4 pt-2 shadow-[0_32px_70px_-38px_rgba(61,22,32,0.38)] backdrop-blur-[2px] sm:px-8 sm:pb-5">
             <CakeStage
               cake={cake}

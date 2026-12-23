@@ -8,31 +8,17 @@ import SectionWrapper from './SectionWrapper'
 /*  Config                                                                    */
 /* -------------------------------------------------------------------------- */
 
-const RATIO = {
-  portrait: 'aspect-[3/4]',
-  landscape: 'aspect-[4/3]',
-  square: 'aspect-square',
-  tall: 'aspect-[2/3]',
-}
+// Gentle tilt suited for hanging polaroids (origin-top).
+const TILTS = [-1.5, 1.2, -0.8, 1.5, -1.2, 0.9]
 
-const SPAN = {
-  portrait: 'sm:col-span-4',
-  tall: 'sm:col-span-4',
-  landscape: 'sm:col-span-8',
-  square: 'sm:col-span-4',
-}
-
-// Different tilt for every polaroid, so they look scattered on a table.
-const TILTS = [-2.5, 1.8, -1, 2.2, -1.6, 1.2]
-
-// Washi tape: different colour, width, angle and offset for each photo.
+// Washi tape: subtle corner accents.
 const TAPES = [
-  { bg: 'bg-[#c9b58e]/70', rot: -7, w: 'w-[84px] sm:w-[96px]', x: 4 },
-  { bg: 'bg-[#d6a9ab]/65', rot: 5, w: 'w-[70px] sm:w-[82px]', x: -10 },
-  { bg: 'bg-[#b7c1a0]/70', rot: -3, w: 'w-[92px] sm:w-[104px]', x: 12 },
-  { bg: 'bg-[#c9b58e]/70', rot: 8, w: 'w-[76px] sm:w-[88px]', x: -6 },
-  { bg: 'bg-[#d6a9ab]/65', rot: -5, w: 'w-[88px] sm:w-[100px]', x: 8 },
-  { bg: 'bg-[#b7c1a0]/70', rot: 4, w: 'w-[72px] sm:w-[84px]', x: -12 },
+  { bg: 'bg-[#c9b58e]/75', rot: -7 },
+  { bg: 'bg-[#d6a9ab]/75', rot: 5 },
+  { bg: 'bg-[#b7c1a0]/75', rot: -3 },
+  { bg: 'bg-[#c9b58e]/75', rot: 8 },
+  { bg: 'bg-[#d6a9ab]/75', rot: -5 },
+  { bg: 'bg-[#b7c1a0]/75', rot: 4 },
 ]
 
 // Edit these if you want different wording (or pass them inside `gallery`).
@@ -58,31 +44,9 @@ const PAPER_NOISE =
 const ar = (n, pad = 0) =>
   n.toLocaleString('ar-EG', { minimumIntegerDigits: pad || 1, useGrouping: false })
 
-function photosLabel(n) {
-  if (n === 1) return 'صورة واحدة'
-  if (n === 2) return 'صورتان'
-  if (n <= 10) return `${ar(n)} صور`
-  return `${ar(n)} صورة`
-}
-
 /* -------------------------------------------------------------------------- */
 /*  Small pieces                                                              */
 /* -------------------------------------------------------------------------- */
-
-function Ornament() {
-  return (
-    <div
-      aria-hidden="true"
-      className="mt-12 flex items-center justify-center gap-3 text-[#b9a27a] sm:hidden"
-    >
-      <span className="h-px w-10 bg-current opacity-50" />
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z" />
-      </svg>
-      <span className="h-px w-10 bg-current opacity-50" />
-    </div>
-  )
-}
 
 const STACK = [
   { left: '26%', top: '30%', rot: 2 }, // front
@@ -199,7 +163,6 @@ function Lightbox({ images, start, onClose }) {
     [n],
   )
 
-  // Keyboard: Esc closes. In an RTL layout "next" lives on the left.
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === 'Escape') onClose()
@@ -210,7 +173,6 @@ function Lightbox({ images, start, onClose }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [onClose, paginate])
 
-  // Lock page scroll while open + focus the close button.
   useEffect(() => {
     const prev = document.body.style.overflow
     document.body.style.overflow = 'hidden'
@@ -220,7 +182,6 @@ function Lightbox({ images, start, onClose }) {
     }
   }, [])
 
-  // Warm up the neighbours so swiping feels instant.
   useEffect(() => {
     ;[index + 1, index - 1].forEach((j) => {
       const target = images[(j + n) % n]
@@ -281,7 +242,7 @@ function Lightbox({ images, start, onClose }) {
               src={img.src}
               alt={img.alt}
               draggable={false}
-              className="max-h-[66vh] w-full select-none object-contain bg-[#e8dfd1]"
+              className="max-h-[66vh] w-full select-none bg-[#e8dfd1] object-contain"
             />
             {img.caption && (
               <figcaption
@@ -311,7 +272,7 @@ function Lightbox({ images, start, onClose }) {
           </button>
 
           <div className="flex min-w-[88px] flex-col items-center gap-2">
-            <span style={HAND} className="text-lg tabular-nums">
+            <span dir="ltr" style={HAND} className="text-lg tabular-nums">
               {ar(index + 1)} / {ar(n)}
             </span>
             <div className="flex gap-1.5" aria-hidden="true">
@@ -466,41 +427,67 @@ export default function Gallery({ gallery }) {
             <span style={HAND} className="text-lg text-[#8a6f45] sm:text-xl">
               {labels.album}
             </span>
-
-          
           </motion.div>
 
-          {/* Photos */}
-          <div className="relative grid grid-cols-1 items-start gap-x-8 gap-y-12 sm:grid-cols-12 sm:gap-x-7 sm:gap-y-16 lg:gap-x-10 lg:gap-y-20">
+          {/* Photos - Hanging Polaroids */}
+          <div className="relative grid grid-cols-2 items-start gap-x-3 gap-y-12 sm:gap-x-8 sm:gap-y-16 lg:gap-x-12 lg:gap-y-20">
             {images.map((img, i) => {
               const tilt = TILTS[i % TILTS.length]
               const tape = TAPES[i % TAPES.length]
-              const delay = (i % 3) * 0.12 + 0.1
+              const delay = (i % 2) * 0.12 + 0.1
+              const isRightCol = i % 2 === 1
 
               return (
-                <div key={img.src} className={SPAN[img.ratio] ?? SPAN.square}>
-                  {/* Card: drops onto the table, straightens on hover / touch */}
+                <div
+                  key={img.src}
+                  className={`relative ${isRightCol ? 'mt-5 sm:mt-10' : ''}`}
+                >
+                  {/* String line above each photo */}
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute -top-5 -left-3 -right-3 z-0 sm:-top-6 sm:-left-6 sm:-right-6"
+                  >
+                    <svg
+                      viewBox="0 0 240 18"
+                      fill="none"
+                      className="h-4 w-full text-[#b9955a]/75 sm:h-5"
+                      preserveAspectRatio="none"
+                    >
+                      <path
+                        d="M0 4 Q 120 17 240 4"
+                        stroke="currentColor"
+                        strokeWidth="1.2"
+                        strokeLinecap="round"
+                      />
+                    </svg>
+                  </div>
+
+                  {/* Card: hangs from the top and straightens gently on hover */}
                   <motion.div
                     initial={
                       reduce
                         ? { opacity: 0, rotate: tilt }
                         : {
                             opacity: 0,
-                            y: 50,
-                            scale: 1.05,
-                            rotate: tilt + (i % 2 === 0 ? -7 : 7),
+                            y: 45,
+                            scale: 1.04,
+                            rotate: tilt + (i % 2 === 0 ? -4 : 4),
                           }
                     }
                     whileInView={{ opacity: 1, y: 0, scale: 1, rotate: tilt }}
                     whileHover={
                       reduce
                         ? undefined
-                        : { rotate: 0, y: -8, transition: { duration: 0.35 } }
+                        : {
+                            rotate: 0,
+                            y: -4,
+                            transition: { type: 'spring', stiffness: 220, damping: 16 },
+                          }
                     }
                     whileTap={
                       reduce
                         ? undefined
-                        : { rotate: 0, y: -4, transition: { duration: 0.2 } }
+                        : { rotate: 0, y: -2, transition: { duration: 0.2 } }
                     }
                     viewport={viewportOnce}
                     transition={{
@@ -513,18 +500,25 @@ export default function Gallery({ gallery }) {
                         delay,
                       },
                     }}
-                    className="group relative mx-auto w-[92%] sm:w-full"
+                    className="group relative mx-auto w-full origin-top"
                   >
+                    {/* Wooden clothespin */}
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute -top-5 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center sm:-top-6"
+                    >
+                      <span className="h-3.5 w-2.5 rounded-sm border border-[#8f6d43]/40 bg-[#c9a87c] shadow-[0_2px_4px_rgba(48,34,24,0.22)] sm:h-5 sm:w-3.5" />
+                      <span className="-mt-1 h-1.5 w-3.5 rounded-full bg-[#6a4e2f]/45 sm:w-5" />
+                    </div>
+
                     {/* Printed photo */}
-                    <div className="relative bg-[#fffefa] p-2.5 pb-3.5 shadow-[0_2px_3px_rgba(48,34,24,0.14),0_18px_32px_-12px_rgba(48,34,24,0.4)] transition-shadow duration-500 group-hover:shadow-[0_3px_5px_rgba(48,34,24,0.14),0_28px_44px_-14px_rgba(48,34,24,0.45)] sm:p-3 sm:pb-4">
+                    <div className="relative bg-[#fffefa] p-1.5 pb-2.5 shadow-[0_2px_3px_rgba(48,34,24,0.14),0_14px_24px_-10px_rgba(48,34,24,0.38)] transition-shadow duration-500 group-hover:shadow-[0_4px_8px_rgba(48,34,24,0.16),0_26px_42px_-12px_rgba(48,34,24,0.45)] sm:p-3 sm:pb-4">
                       {/* Image (opens the lightbox) */}
                       <button
                         type="button"
                         onClick={(e) => openAt(i, e)}
                         aria-label={`عرض الصورة ${ar(i + 1)} بحجم كبير`}
-                        className={`relative block w-full cursor-zoom-in overflow-hidden bg-[#e8dfd1] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b9955a] ${
-                          RATIO[img.ratio] ?? RATIO.square
-                        }`}
+                        className="relative block aspect-[3/4] w-full cursor-zoom-in overflow-hidden bg-[#e8dfd1] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b9955a]"
                       >
                         <img
                           src={img.src}
@@ -534,44 +528,34 @@ export default function Gallery({ gallery }) {
                         />
                       </button>
 
-                      {/* Caption */}
+                      {/* Caption + fixed numbering */}
                       <div
                         dir="rtl"
-                        className="mt-3 flex items-start justify-between gap-3 px-0.5 sm:mt-4"
+                        className="mt-2 flex items-start justify-between gap-2 px-0.5 sm:mt-4 sm:gap-3"
                       >
                         <span
                           style={HAND}
-                          className="text-xl leading-snug text-[#5f4e3a] [text-wrap:balance] sm:text-2xl"
+                          className="line-clamp-2 min-w-0 flex-1 text-sm leading-tight text-[#5f4e3a] sm:text-2xl sm:leading-snug"
                         >
                           {img.caption}
                         </span>
                         <span
+                          dir="ltr"
                           style={HAND}
-                          className="pt-2 text-sm text-[#a08a67]"
+                          className="shrink-0 pt-0.5 text-xs tabular-nums text-[#a08a67] sm:pt-2 sm:text-sm"
                         >
                           {ar(i + 1, 2)}
                         </span>
                       </div>
                     </div>
 
-                    {/* Washi tape */}
+                    {/* Subtle corner washi tape */}
                     <div
-                      className="pointer-events-none absolute -top-3 left-1/2 z-10 -translate-x-1/2 sm:-top-4"
-                      style={{ marginLeft: tape.x }}
-                    >
-                      <div
-                        className={`h-7 sm:h-8 ${tape.w} ${tape.bg} shadow-[0_2px_4px_rgba(65,48,30,0.1)] backdrop-blur-[1px]`}
-                        style={{
-                          transform: `rotate(${tape.rot}deg)`,
-                          clipPath:
-                            'polygon(0 6%, 4% 0, 8% 6%, 12% 0, 16% 6%, 20% 0, 24% 6%, 28% 0, 32% 6%, 36% 0, 40% 6%, 44% 0, 48% 6%, 52% 0, 56% 6%, 60% 0, 64% 6%, 68% 0, 72% 6%, 76% 0, 80% 6%, 84% 0, 88% 6%, 92% 0, 96% 6%, 100% 0, 100% 94%, 96% 100%, 92% 94%, 88% 100%, 84% 94%, 80% 100%, 76% 94%, 72% 100%, 68% 94%, 64% 100%, 60% 94%, 56% 100%, 52% 94%, 48% 100%, 44% 94%, 40% 100%, 36% 94%, 32% 100%, 28% 94%, 24% 100%, 20% 94%, 16% 100%, 12% 94%, 8% 100%, 4% 94%, 0 100%)',
-                        }}
-                      />
-                    </div>
+                      aria-hidden="true"
+                      className={`pointer-events-none absolute -bottom-2 right-3 z-10 h-3 w-10 ${tape.bg} shadow-[0_1px_2px_rgba(48,34,24,0.16)] sm:h-4 sm:w-14`}
+                      style={{ transform: `rotate(${tape.rot * -0.7}deg)` }}
+                    />
                   </motion.div>
-
-                  {/* Small divider between photos (mobile only) */}
-                  {i < images.length - 1 && <Ornament />}
                 </div>
               )
             })}

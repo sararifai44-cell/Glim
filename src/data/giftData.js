@@ -52,7 +52,21 @@ export const giftData = {
     coverAlt: "ورق كريمي عليه بتلات بلون الخمري",
     signature: "بكل حبي",
   },
+  intro: {
+    enabled: true,
 
+    title: "Happy Birthday",
+    subtitle: "لأجمل شخص بحياتي ❤️",
+
+    instruction: "أدخل الرقم السري لفتح هديتك",
+
+    secretCode: "140825",
+
+    hint: "بتتذكر هداك اليوم المميز؟",
+
+    successMessage: "عرفتها! ❤️",
+    errorMessage: "مو هاد الرقم، جرب مرة تانية ❤️",
+  },
   /* ── B. Hero ────────────────────────────────────────────────── */
   hero: {
     eyebrow: "A LITTLE GIFT, FULL OF MEMORIES",
@@ -85,46 +99,6 @@ export const giftData = {
         image: "/images/02-memory-scrapbook.jpg",
         alt: "صور وذكريات من أول لقاء",
       },
-      {
-        date: "تموز 2021",
-        title: "مشوار بلا خطة",
-        description:
-          "ما كان عنا وجهة، ركبنا ومشينا وضحكنا طول الطريق. وطلع من أحلى المشاوير.",
-        image: "/images/04-heart-shadow.jpg",
-        alt: "ظلال أيدينا على الأرض",
-      },
-      {
-        date: "كانون الأول 2021",
-        title: "أول شتوية",
-        description:
-          "برد برّا، قهوة سخنة جوّا، وحكي ما بيخلص. كل ما يجي الشتا برجع لهديك الأيام.",
-        image: "/images/01-love-letter.jpg",
-        alt: "رسالة وذكريات شتوية",
-      },
-      {
-        date: "أيار 2022",
-        title: "صار إلنا مكان",
-        description:
-          "لأي حدا هو مكان عادي، بس إلنا فيه ضحك وحكي وتفاصيل صغيرة ما بتنحكى.",
-        image: "/images/04-rose-bouquet.jpg",
-        alt: "باقة ورد في مكان دافئ",
-      },
-      {
-        date: "أيلول 2023",
-        title: "هداك اليوم",
-        description:
-          "في أيام ما بتحتاج صور حتى تتذكرها، وهاد واحد منها. لسا بتذكر كل تفصيل فيه.",
-        image: "/images/05-birthday-cake.jpg",
-        alt: "كيكة احتفال وسط أضواء دافئة",
-      },
-      {
-        date: "اليوم",
-        title: "لسا ما خلصت",
-        description:
-          "لسا في طلعات ما عملناها، وأماكن ما شفناها، وصور ما انأخدت. يلا ع الجاي.",
-        image: "/images/01-fireworks-together.jpg",
-        alt: "أضواء احتفال في السماء",
-      },
     ],
   },
 
@@ -142,6 +116,7 @@ export const giftData = {
         caption: "الليلة اللي ضيّعنا فيها الوقت",
         alt: "أضوية ليلية",
       },
+
       {
         src: "/images/Sunset Overlook Together.png",
         ratio: "landscape",
@@ -211,7 +186,7 @@ export const giftData = {
   quiz: {
     eyebrow: "الفصل الرابع",
     title: "بتعرفيني منيح؟",
-    subtitle: "أربع أسئلة، ولا غش بالون ماي",
+    subtitle: "خمس أسئلة… وفرّجينا قدّيش بتفهمي تلميحاتي",
 
     // Short labels drawn on the result card.
     resultLabels: {
@@ -232,56 +207,77 @@ export const giftData = {
 
     questions: [
       {
-        question: "شو أول شي عملناه سوا؟",
+        question: "لما أقول «ما في شي، عادي»، شو بكون بقصد؟",
         options: [
-          "قهوة سريعة صارت سهرة",
-          "مشوار بلا وجهة",
-          "فيلم ما خلصنا نصّه",
-          "عشا غلطنا بالحجز",
+          "فعلاً ما في شي",
+          "في شي كبير بس ناطرة تسأل",
+          "موضوع تافه بس علق براسي",
+          "أنا جوعانة",
         ],
-        correct: 0,
-        feedback: "قلنا قهوة سريعة… وطلعنا الفجر.",
-      },
-      {
-        question: "شو أكثر شي تفسديه؟",
-        options: ["الطبخة", "الخطة", "النوم", "مزاج الصبح"],
         correct: 1,
-        feedback: "الخطة! بس الخطط الفاشلة أحلى ذكريات.",
+        feedback: "«عادي» هي أخطر كلمة بالقاموس.",
       },
       {
-        question: "إذا زعلتي، شو أسرع طريقة لأصالحك؟",
-        options: ["أكل", "كلام حلو", "نومة وراحة", "سندويش وبعدين كلام حلو"],
-        correct: 3,
-        feedback: "سندويش أول، والكلام الحلو بعدين.",
-      },
-      {
-        question: "شو أنا بالضبط عندك؟",
+        question: "لما أقول «اعملي اللي بدك ياه»، شو يعني؟",
         options: [
-          "اللي بيحمل الشنطة",
-          "اللي ما بيسكت",
-          "اللي بيشتغل معك ومدلّلك",
-          "اللي دايماً جوعان",
+          "حرية كاملة",
+          "فخ اختبار ذكاء",
+          "اقتراح مبطّن",
+          "بس لا تختاري هداك الخيار",
+        ],
+        correct: 3,
+        feedback: "الجواب الآمن دايماً هو ترجع تسأل شو بتفضّل.",
+      },
+      {
+        question: "لما أكتب «أوكي» لحالها، بدون قلب ولا نقطة؟",
+        options: [
+          "موافقة سريعة",
+          "زعل تحت الإنشاء",
+          "سمعت بس مو مقتنعة",
+          "بطارية التلفون أو المزاج خلصت",
+        ],
+        correct: 1,
+        feedback: "النقطة لحالها بتغيّر المعنى ١٨٠ درجة.",
+      },
+      {
+        question: "لما أقول «رح أجهز خلال ٥ دقايق»، كم بتكون بالواقع؟",
+        options: [
+          "٥ دقايق حرفياً",
+          "٢٠ دقيقة",
+          "٤٥ دقيقة مع تغيير اللوك مرتين",
+          "لسا ما فتحت الخزانة",
         ],
         correct: 2,
-        feedback: "ما بعرف شو كنتي بدك… بس هاد الجواب الصح.",
+        feedback: "هاد السؤال له معامل تصحيح تلقائي.",
+      },
+      {
+        question: "لما أسأل «شو بدنا ناكل اليوم؟» شو بتكون النية؟",
+        options: [
+          "فعلاً محتارة",
+          "بدي حدا يقرر عني",
+          "بدي أكل شي معين بس مستحية أطلبه",
+          "جوعانة حلو مو أكل",
+        ],
+        correct: 1,
+        feedback: "لو قلت «أي شي»، رح يرجع السؤال ينطرح من جديد.",
       },
     ],
 
     results: {
       high: {
         threshold: 100,
-        title: "حوّاسة عليّ!",
-        message: "أربعة من أربعة… يا إما بتحبيني كتير أو عم تكسبيني.",
+        title: "مترجمة معتمدة!",
+        message: "خمسة من خمسة… ما عاد يمرق عليكي ولا تلميح، ختمناها بامتياز.",
       },
       mid: {
         threshold: 50,
         title: "نص صح، نص غلط",
-        message: "يالله منقسم الحب ٥٠٪… رح جمعلك النص الباقي.",
+        message: "قريبة كتير… باقي لك كم موقف وتصيري تقرئي أفكاري من أول نظرة.",
       },
       low: {
         threshold: 0,
         title: "مين أنتِ؟",
-        message: "يلا منتعرف من جديد على القهوة… على حسابي.",
+        message: "واضح بدنا جلسة ترجمة مكثفة… يلا نعيد الدرس من أول وجديد.",
       },
     },
   },
@@ -367,6 +363,56 @@ export const giftData = {
     },
     replayLabel: "شغّلي الهدية كلها من جديد",
     footerNote: "معمولة بحب، تفصيلة صغيرة ورا تفصيلة.",
+
+    /* ── My favorite part: the Certificate of Chaos ─────────────
+       Auto-opens once when the visitor reaches the end of this section.
+       `certificate` lives at the top level of giftData (see below). */
+  },
+
+  /* ── K. Certificate of Chaos (mock award popup) ─────────────── */
+  certificate: {
+    enabled: true,
+    // Label of the small reopen button that appears in the footer after closing.
+    reopenLabel: "عرض الشهادة مرة ثانية",
+
+    // All strings are optional — sensible Arabic defaults live in CertificateModal.jsx.
+    // `{name}` is replaced by `giftData.recipient`.
+    eyebrow: "شهادة الفوضى",
+    kicker: "بشكلٍ رسمي وغير رسمي",
+    awardPrefix: "تُمنح هذه الشهادة لـ",
+    dateLabel: "التاريخ",
+    signatureLabel: "التوقيع",
+    sealHint: "اضغطي على الخاتم لتختّمي الشهادة",
+    sealedNote: "مختومة ومُعتمدة بلا رجعة",
+    changeTitle: "بدّلي اللقب",
+    copyLabel: "انسخي الشهادة",
+    copiedLabel: "انسخت!",
+    shareLabel: "شاركيها",
+    sharedLabel: "جاهزة للمشاركة",
+    copyErrorLabel: "ما زبط النسخ",
+    closeLabel: "إغلاق",
+    footerNote: "سارية المفعول إلى ما لا نهاية · بلا تاريخ انتهاء",
+
+    // Funny preset titles cycled by the "بدّلي اللقب" button.
+    // Leave `title` unset to allow cycling; set `title` (+ `reason`) to lock one custom award.
+    titles: [
+      {
+        title: "شهادة رسمية بالحلاوة",
+        reason: "بسبب قدرتك الخارقة على تحويل أي يوم عادي إلى ذكرى ما بتننسى.",
+      },
+      {
+        title: "وسام قلب بلا حدود",
+        reason: "لأن قلبك أوسع من كل الأعذار، وبيحب بلا شروط ولا حساب.",
+      },
+      {
+        title: "جائزة الضحكة اللي بتعدي",
+        reason: "لأن ضحكتك بتوصل قبل ما توصل، وبتغيّر مزاج أي مكان.",
+      },
+      {
+        title: "لقب: حلوة بلا منافس",
+        reason: "لأن هالجائزة ما في بعدها منافسة أصلاً… وبكل ثقة.",
+      },
+    ],
   },
 
   /* ── Navigation ────────────────────────────────────────────── */

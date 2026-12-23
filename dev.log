@@ -1,0 +1,979 @@
+
+  [32m[1mVITE[22m v6.4.6[39m  [2mready in [0m[1m3305[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.137.1:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.20.10.4:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m11:27:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:28:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:28:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:28:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:29:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:29:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:30:30 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:30:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:31:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:31:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:31:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:31:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:32:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m11:32:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m11:33:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m11:33:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Letters.jsx, /src/index.css[22m
+[2m11:33:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/SurpriseCard.jsx, /src/index.css[22m
+[2m11:33:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/SurpriseCard.jsx, /src/index.css[22m
+[2m11:33:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Surprises.jsx, /src/index.css[22m
+[2m11:33:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m11:33:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m11:33:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m11:33:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m11:33:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx, /src/index.css[22m
+[2m11:33:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx, /src/index.css[22m
+[2m11:34:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m11:34:20 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m11:34:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MusicPlayer.jsx, /src/index.css[22m
+[2m11:34:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MusicPlayer.jsx, /src/index.css[22m
+[2m11:34:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MusicPlayer.jsx, /src/index.css[22m
+[2m11:34:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m11:34:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m11:34:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m11:34:39 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/GalleryLightbox.jsx, /src/index.css[22m
+[2m11:34:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/GalleryLightbox.jsx, /src/index.css[22m
+[2m11:34:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/GalleryLightbox.jsx, /src/index.css[22m
+[2m11:36:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Navigation.jsx, /src/index.css[22m
+[2m11:36:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Navigation.jsx, /src/index.css[22m
+[2m11:36:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Navigation.jsx, /src/index.css[22m
+[2m11:36:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MobileIndex.jsx, /src/index.css[22m
+[2m11:36:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MobileIndex.jsx, /src/index.css[22m
+[2m11:36:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MobileIndex.jsx, /src/index.css[22m
+[2m11:36:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MobileIndex.jsx, /src/index.css[22m
+[2m11:36:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Letters.jsx, /src/index.css[22m
+[2m11:36:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m11:36:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\LetterReader.jsx, /src/index.css[22m
+[2m11:36:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\LetterReader.jsx, /src/index.css[22m
+[2m11:36:52 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m11:36:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CakeSvg.jsx, /src/index.css[22m
+[2m11:36:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:36:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m11:36:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m11:37:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m11:37:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m11:37:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/SurpriseCard.jsx, /src/index.css[22m
+[2m11:39:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:39:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:54:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mscripts/generate-demo-images.mjs[22m
+[2m11:55:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mscripts/generate-demo-images.mjs[22m
+[2m11:55:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mscripts/generate-demo-images.mjs[22m
+[2m11:55:52 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:55:55 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:35:07 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mscripts/generate-demo-images.mjs[22m
+[2m12:35:54 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:36:40 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:39:23 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:40:58 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:42:07 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:42:31 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:52:30 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:53:03 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:53:28 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:05:46 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:06:07 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:06:47 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:07:36 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:07:53 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:08:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:09:13 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:09:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:12:52 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:13:22 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:13:46 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:14:03 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:14:25 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:14:38 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:14:57 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:19:15 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:20:15 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:20:21 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:23:58 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:24:06 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:24:17 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/RevealText.jsx, /src/index.css[22m
+[2m1:24:25 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/RevealText.jsx, /src/index.css[22m
+[2m1:28:23 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:28:31 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:28:37 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:30:18 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:30:23 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\Hero.jsx: Unexpected token (104:42)
+
+[0m [90m 102 |[31m             {[33m...[31menter([35m0.1[31m)}
+ [90m 103 |[31m             className[33m=[31m[32m"[31m
+[31m[1m>[22m[31m[90m 104 |[31m               mb[33m-[31m[35m5[31m flex items[33m-[31mcenter gap[33m-[31m[35m2.5[31m
+ [90m     |[31m                                           [31m[1m^[22m[31m
+ [90m 105 |[31m               sm[33m:[31mmb[33m-[31m[35m7[31m
+ [90m 106 |[31m             [32m"[31m
+ [90m 107 |[31m           [33m>[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/Hero.jsx[39m:104:42
+[33m  102|              {...enter(0.1)}
+  103|              className="
+  104|                mb-5 flex items-center gap-2.5
+     |                                            ^
+  105|                sm:mb-7
+  106|              "[39m
+      at constructor (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:3450:19)
+      at JSXParserMixin.unexpected (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:3470:16)
+      at JSXParserMixin.jsxParseIdentifier (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7373:12)
+      at JSXParserMixin.jsxParseNamespacedName (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7380:23)
+      at JSXParserMixin.jsxParseAttribute (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7456:22)
+      at JSXParserMixin.jsxParseOpeningElementAfterName (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7471:28)
+      at JSXParserMixin.jsxParseOpeningElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7466:17)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7490:33)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7553:17)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7563:19)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8698:28)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8352:23)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7568:20)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at JSXParserMixin.parseExpressionBase (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7767:23)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9450:16)
+      at JSXParserMixin.parseExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:17)
+      at JSXParserMixin.parseReturnStatement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10201:28)
+      at JSXParserMixin.parseStatementContent (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9844:21)
+      at JSXParserMixin.parseStatementLike (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9813:17)
+      at JSXParserMixin.parseStatementListItem (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9793:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10376:61)
+      at JSXParserMixin.parseBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10369:10)
+      at JSXParserMixin.parseBlock (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10357:10)
+      at JSXParserMixin.parseFunctionBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9124:24)
+      at JSXParserMixin.parseFunctionBodyAndFinish (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9110:10)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10506:12
+      at JSXParserMixin.withSmartMixTopicForbiddingContext (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9432:14)
+      at JSXParserMixin.parseFunction (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10505:10)
+[2m1:30:37 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:30:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:30:51 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\Hero.jsx: Unexpected token (104:42)
+
+[0m [90m 102 |[31m             {[33m...[31menter([35m0.1[31m)}
+ [90m 103 |[31m             className[33m=[31m[32m"[31m
+[31m[1m>[22m[31m[90m 104 |[31m               mb[33m-[31m[35m5[31m flex items[33m-[31mcenter gap[33m-[31m[35m2.5[31m
+ [90m     |[31m                                           [31m[1m^[22m[31m
+ [90m 105 |[31m               sm[33m:[31mmb[33m-[31m[35m7[31m
+ [90m 106 |[31m             [32m"[31m
+ [90m 107 |[31m           [33m>[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/Hero.jsx[39m:104:42
+[33m  102|              {...enter(0.1)}
+  103|              className="
+  104|                mb-5 flex items-center gap-2.5
+     |                                            ^
+  105|                sm:mb-7
+  106|              "[39m
+      at constructor (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:3450:19)
+      at JSXParserMixin.unexpected (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:3470:16)
+      at JSXParserMixin.jsxParseIdentifier (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7373:12)
+      at JSXParserMixin.jsxParseNamespacedName (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7380:23)
+      at JSXParserMixin.jsxParseAttribute (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7456:22)
+      at JSXParserMixin.jsxParseOpeningElementAfterName (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7471:28)
+      at JSXParserMixin.jsxParseOpeningElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7466:17)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7490:33)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7553:17)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7563:19)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8698:28)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8352:23)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7568:20)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at JSXParserMixin.parseExpressionBase (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7767:23)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9450:16)
+      at JSXParserMixin.parseExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:17)
+      at JSXParserMixin.parseReturnStatement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10201:28)
+      at JSXParserMixin.parseStatementContent (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9844:21)
+      at JSXParserMixin.parseStatementLike (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9813:17)
+      at JSXParserMixin.parseStatementListItem (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9793:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10376:61)
+      at JSXParserMixin.parseBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10369:10)
+      at JSXParserMixin.parseBlock (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10357:10)
+      at JSXParserMixin.parseFunctionBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9124:24)
+      at JSXParserMixin.parseFunctionBodyAndFinish (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9110:10)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10506:12
+      at JSXParserMixin.withSmartMixTopicForbiddingContext (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9432:14)
+      at JSXParserMixin.parseFunction (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10505:10)
+[2m1:33:06 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:37:10 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:37:10 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:30:52 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:30:52 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:31:06 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:41:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:41:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:41:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:41:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:44:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:45:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:45:49 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:45:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:47:06 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:49:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:49:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m1:51:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m1:52:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:52:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:01:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Navigation.jsx, /src/index.css[22m
+[2m2:01:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Navigation.jsx, /src/index.css[22m
+[2m2:03:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Navigation.jsx, /src/index.css[22m
+[2m2:05:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m2:06:03 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m2:08:55 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:09:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:09:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:09:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:09:30 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:11:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:11:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:13:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:13:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:13:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:14:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:14:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:14:58 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:15:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:16:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m2:17:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:17:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:18:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m2:18:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m2:19:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Hero.jsx, /src/index.css[22m
+[2m2:24:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:25:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:27:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:31:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:37:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:40:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:46:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:52:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:54:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:55:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:56:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:56:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m2:59:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:00:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:02:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:11:14 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:11:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:14:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:19:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:20:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:23:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:24:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m3:27:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:27:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:28:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m3:31:51 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:31:51 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:33:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:34:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:40:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m3:41:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:41:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:42:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:42:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:42:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:42:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:45:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m3:50:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Letters.jsx, /src/index.css[22m
+[2m3:50:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Letters.jsx, /src/index.css[22m
+[2m3:50:39 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./WaxSeal" from "src/components/Letters.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/Letters.jsx[39m:8:20
+[33m  23 |  import SectionWrapper from "./SectionWrapper";
+  24 |  import LetterReader from "./LetterReader";
+  25 |  import WaxSeal from "./WaxSeal";
+     |                       ^
+  26 |  const HAND = { fontFamily: "'Aref Ruqaa', 'Amiri', serif" };
+  27 |  const TILTS = [-0.8, 0.7, -0.5];[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 10)
+      at async TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+[2m3:50:44 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./WaxSeal" from "src/components/Letters.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/Letters.jsx[39m:8:20
+[33m  23 |  import SectionWrapper from "./SectionWrapper";
+  24 |  import LetterReader from "./LetterReader";
+  25 |  import WaxSeal from "./WaxSeal";
+     |                       ^
+  26 |  const HAND = { fontFamily: "'Aref Ruqaa', 'Amiri', serif" };
+  27 |  const TILTS = [-0.8, 0.7, -0.5];[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 10)
+      at async TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+[2m3:50:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\LetterReader.jsx, /src/index.css[22m
+[2m3:50:50 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./WaxSeal" from "src/components/LetterReader.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/LetterReader.jsx[39m:6:20
+[33m  21 |  import { EASE } from "../utils/motion";
+  22 |  import { useLockBodyScroll } from "../hooks/useLockBodyScroll";
+  23 |  import WaxSeal from "./WaxSeal";
+     |                       ^
+  24 |  const HAND = { fontFamily: "'Aref Ruqaa', 'Amiri', serif" };
+  25 |  export default function LetterReader({ letter, onClose }) {[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+[2m3:52:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m3:52:06 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./WaxSeal" from "src/components/LetterReader.jsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/LetterReader.jsx[39m:6:20
+[33m  21 |  import { EASE } from "../utils/motion";
+  22 |  import { useLockBodyScroll } from "../hooks/useLockBodyScroll";
+  23 |  import WaxSeal from "./WaxSeal";
+     |                       ^
+  24 |  const HAND = { fontFamily: "'Aref Ruqaa', 'Amiri', serif" };
+  25 |  export default function LetterReader({ letter, onClose }) {[39m
+[2m3:52:07 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./WaxSeal" from "src/components/LetterReader.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/LetterReader.jsx[39m:6:20
+[33m  21 |  import { EASE } from "../utils/motion";
+  22 |  import { useLockBodyScroll } from "../hooks/useLockBodyScroll";
+  23 |  import WaxSeal from "./WaxSeal";
+     |                       ^
+  24 |  const HAND = { fontFamily: "'Aref Ruqaa', 'Amiri', serif" };
+  25 |  export default function LetterReader({ letter, onClose }) {[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+[2m3:52:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Letters.jsx, /src/index.css[22m
+[2m3:59:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\LetterReader.jsx, /src/index.css[22m
+[2m4:01:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\LetterReader.jsx, /src/index.css[22m
+[2m4:03:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\LetterReader.jsx, /src/index.css[22m
+[2m4:05:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\LetterReader.jsx, /src/index.css[22m
+[2m4:08:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Letters.jsx, /src/index.css[22m
+[2m4:10:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:10:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:10:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:11:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx, /src/index.css[22m
+[2m4:12:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m4:12:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx, /src/index.css[22m
+[2m4:13:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:14:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:15:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx, /src/index.css[22m
+[2m4:15:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx, /src/index.css[22m
+[2m4:16:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:18:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:24:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:25:03 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx, /src/index.css[22m
+[2m4:25:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx, /src/index.css[22m
+[2m4:25:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m4:26:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:26:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:26:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:27:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:27:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:31:58 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:31:58 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:32:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m4:32:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:33:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:33:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:33:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:33:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx[22m
+[2m4:34:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx, /src/index.css[22m
+[2m4:35:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx[22m
+[2m4:35:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx, /src/index.css[22m
+[2m4:35:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx[22m
+[2m4:35:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx[22m
+[2m4:42:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:42:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:42:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:42:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:42:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:42:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:43:03 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:43:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx, /src/index.css[22m
+[2m4:44:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx[22m
+[2m4:44:06 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/components/QuizResult.jsx[22m Could not Fast Refresh (export removed)
+[2m4:44:06 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx, /src/index.css[22m
+[2m4:44:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizResult.jsx, /src/index.css[22m
+[2m4:44:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/components/QuizResult.jsx[22m Could not Fast Refresh (new export)
+[2m4:44:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Quiz.jsx, /src/index.css[22m
+[2m4:44:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m4:45:10 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/QuizCard.jsx, /src/index.css[22m
+[2m4:54:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MusicPlayer.jsx, /src/index.css[22m
+[2m4:54:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MusicPlayer.jsx, /src/index.css[22m
+[2m4:55:10 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:55:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:55:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:56:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:56:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:56:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:56:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:56:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Surprises.jsx, /src/index.css[22m
+[2m4:56:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/SurpriseCard.jsx, /src/index.css[22m
+[2m4:56:51 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m4:57:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx[22m
+[2m4:57:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/components/BirthdayCakeSurprise.jsx[22m Could not Fast Refresh (export removed)
+[2m4:57:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:57:55 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m4:58:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/components/BirthdayCakeSurprise.jsx[22m Could not Fast Refresh (new export)
+[2m4:58:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:58:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m4:58:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m4:58:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m4:59:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m4:59:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m4:59:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m5:00:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx[22m
+[2m5:00:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/components/Final.jsx[22m Could not Fast Refresh (export removed)
+[2m5:00:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m5:01:20 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m5:01:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/components/Final.jsx[22m Could not Fast Refresh (new export)
+[2m5:01:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m5:01:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m5:02:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HoldToReveal.jsx, /src/index.css[22m
+[2m5:02:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HoldToReveal.jsx, /src/index.css[22m
+[2m5:02:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HoldToReveal.jsx, /src/index.css[22m
+[2m5:02:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HoldToReveal.jsx, /src/index.css[22m
+[2m5:06:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\SectionWrapper.jsx, /src/index.css[22m
+[2m5:06:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m5:07:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m5:07:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m5:07:48 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m5:08:51 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m5:10:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m5:10:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m5:11:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m5:11:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m5:11:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m5:11:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m5:11:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m5:11:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m5:12:20 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:35:41 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:43:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:44:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:44:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:44:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:45:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:45:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:46:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:46:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:46:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:46:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:46:40 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\Final.jsx: Expected corresponding JSX closing tag for <div>. (62:10)
+
+[0m [90m 60 |[31m           {[90m/* Eyebrow */[31m}
+ [90m 61 |[31m         [33mName[31m[33m=[31m[32m"block h-px w-8 bg-gold/60"[31m [33m/[31m[33m>[31m
+[31m[1m>[22m[31m[90m 62 |[31m           [33m<[31m[33m/[31m[33mmotion[31m[33m.[31mp[33m>[31m
+ [90m    |[31m           [31m[1m^[22m[31m
+ [90m 63 |[31m
+ [90m 64 |[31m           {[90m/* Quote badge */[31m}
+ [90m 65 |[31m          [0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/Final.jsx[39m:62:10
+[33m  64 |            {/* Quote badge */}
+  65 |           
+  66 |            <motion.h2
+     |          ^
+  67 |              initial={{ opacity: 0, y: 26 }}
+  68 |              whileInView={{ opacity: 1, y: 0 }}[39m
+      at constructor (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:3450:19)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7531:16)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7553:17)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7563:19)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8698:28)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8352:23)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7568:20)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at JSXParserMixin.parseExpressionBase (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7767:23)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9450:16)
+      at JSXParserMixin.parseExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:17)
+      at JSXParserMixin.parseReturnStatement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10201:28)
+      at JSXParserMixin.parseStatementContent (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9844:21)
+      at JSXParserMixin.parseStatementLike (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9813:17)
+      at JSXParserMixin.parseStatementListItem (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9793:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10376:61)
+      at JSXParserMixin.parseBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10369:10)
+      at JSXParserMixin.parseBlock (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10357:10)
+      at JSXParserMixin.parseFunctionBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9124:24)
+      at JSXParserMixin.parseFunctionBodyAndFinish (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9110:10)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10506:12
+      at JSXParserMixin.withSmartMixTopicForbiddingContext (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9432:14)
+      at JSXParserMixin.parseFunction (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10505:10)
+      at JSXParserMixin.parseExportDefaultExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10971:19)
+      at JSXParserMixin.parseExport (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10892:25)
+      at JSXParserMixin.parseStatementContent (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9925:27)
+      at JSXParserMixin.parseStatementLike (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9813:17)
+      at JSXParserMixin.parseModuleItem (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9790:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10376:36)
+[2m6:46:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:47:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:47:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:47:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:47:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:47:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:49:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:49:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:49:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:51:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:53:49 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:55:30 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m6:57:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m6:57:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/MusicPlayer.jsx, /src/index.css[22m
+[2m7:02:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:02:00 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/data/giftData.js[39m:305:19
+[33m  303|      eyebrow: "الفصل السادس",
+  304|      title: "تمنّي أمنية",
+  305|      // Personalised line shown under the title. `{name}` is replaced by `recipient`.
+     |                    ^
+  306|      recipient: "أميليا",
+  307|      message: "عندك كعكة صغيرة، وإلها مكانها الخاص اليوم، {name}.",[39m
+[2m7:02:00 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/data/giftData.js[39m:305:19
+[33m  303|      eyebrow: "الفصل السادس",
+  304|      title: "تمنّي أمنية",
+  305|      // Personalised line shown under the title. `{name}` is replaced by `recipient`.
+     |                    ^
+  306|      recipient: "أميليا",
+  307|      message: "عندك كعكة صغيرة، وإلها مكانها الخاص اليوم، {name}.",[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40777:14)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+[2m7:02:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:03:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:04:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:05:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:05:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:05:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:05:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:06:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:06:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:08:14 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:08:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:08:39 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:10:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:10:20 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:11:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:11:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:11:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:13:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:19:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Music.jsx, /src/index.css[22m
+[2m7:21:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:21:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:22:19 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:22:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:26:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:26:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:27:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:28:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:29:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:29:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:31:51 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:32:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:32:30 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:33:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:35:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:36:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:38:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:39:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:39:49 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:40:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:41:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:42:10 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:42:10 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\BirthdayCakeSurprise.jsx: Unexpected token (117:10)
+
+[0m [90m 115 |[31m             [33m<[31m[33mHeart[31m size[33m=[31m{b[33m.[31msize} className[33m=[31m[32m"fill-current text-rose/40"[31m [33m/[31m[33m>[31m
+ [90m 116 |[31m           ) [33m:[31m (
+[31m[1m>[22m[31m[90m 117 |[31m           )}
+ [90m     |[31m           [31m[1m^[22m[31m
+ [90m 118 |[31m         [33m<[31m[33m/[31m[33mmotion[31m[33m.[31mspan[33m>[31m
+ [90m 119 |[31m       ))}
+ [90m 120 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/BirthdayCakeSurprise.jsx[39m:117:10
+[33m  122|  }
+  123|  
+  124|  function GreetingDialog({ hidden, recipient, reduced, onClose, onReplay, replayLabel, doneLabel }) {
+     |                                                                ^
+  125|    const closeRef = useRef(null)
+  126|    const prevFocus = useRef(null)[39m
+      at constructor (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:3450:19)
+      at JSXParserMixin.unexpected (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:3470:16)
+      at JSXParserMixin.parseParenAndDistinguishExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8714:12)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8352:23)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7568:20)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at JSXParserMixin.parseConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7883:29)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7875:17)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at JSXParserMixin.parseExpressionBase (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7767:23)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9455:12)
+      at JSXParserMixin.parseExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:17)
+      at JSXParserMixin.jsxParseExpressionContainer (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7436:31)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7515:36)
+      at JSXParserMixin.jsxParseElement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7553:17)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7563:19)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8698:28)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8352:23)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7568:20)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at JSXParserMixin.parseFunctionBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9117:24)
+      at JSXParserMixin.parseArrowExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9096:10)
+      at JSXParserMixin.parseParenAndDistinguishExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8709:12)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8352:23)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7568:20)
+[2m7:42:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:43:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:43:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:43:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:45:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:45:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m7:45:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/CakeStage.jsx, /src/index.css[22m
+[2m7:47:41 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m7:48:55 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:49:30 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m8:23:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:23:41 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:23:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:28:09 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:28:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:28:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:28:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:36:39 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:38:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:40:06 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:42:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:44:16 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:44:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:44:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:44:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:44:48 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:45:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:45:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:46:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m8:51:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m8:57:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m8:59:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m7:48:52 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:48:52 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:49:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:50:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m7:50:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:57:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m7:57:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:59:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m7:59:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m8:05:39 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m8:49:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m8:50:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m8:54:14 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m8:54:14 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m8:55:55 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m8:56:20 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m9:02:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m9:03:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m9:04:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Gallery.jsx, /src/index.css[22m
+[2m9:05:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m10:30:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m10:30:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m10:34:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m10:36:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m10:42:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m10:42:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroArt.jsx, /src/index.css[22m
+[2m11:01:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:01:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:01:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:01:55 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:02:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:02:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:02:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:04:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:04:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:04:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:04:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:05:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:06:39 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:06:48 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:07:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:10:30 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:14:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:15:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m11:22:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:22:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:25:09 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:27:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:27:55 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:27:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m11:28:11 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m1:46:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m1:46:15 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m1:53:05 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m1:54:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:23:41 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:24:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:24:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:26:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:26:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:30:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:32:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:39:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:39:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:39:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:46:03 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:49:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:55:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:55:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:56:03 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:57:52 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m3:58:04 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:00:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:02:26 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:02:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:04:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:11:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:15:14 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:15:16 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx: Unterminated string constant. (328:25)
+
+[0m [90m 326 |[31m             [33m<[31m[33mdiv[31m className[33m=[31m[32m"mx-auto my-2 h-px w-10 bg-gold/80"[31m [33m/[31m[33m>[31m
+ [90m 327 |[31m
+[31m[1m>[22m[31m[90m 328 |[31m             [33m<[31m[33mp[31m className[33m=[31m[32m"mx-auto max-w-[320px] text-[14px] leading-[1.9] text-[31m
+ [90m     |[31m                          [31m[1m^[22m[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/CertificateModal.jsx[39m:328:25
+      at constructor (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:3450:19)
+      at JSXParserMixin.jsxReadString (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7307:20)
+      at JSXParserMixin.getTokenFromCode (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7592:14)
+      at JSXParserMixin.nextToken (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:2601:10)
+      at JSXParserMixin.next (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:2509:10)
+      at JSXParserMixin.eat (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:2513:12)
+      at JSXParserMixin.jsxParseAttribute (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7457:23)
+      at JSXParserMixin.jsxParseOpeningElementAfterName (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7471:28)
+      at JSXParserMixin.jsxParseOpeningElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7466:17)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7490:33)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElementAt (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7502:32)
+      at JSXParserMixin.jsxParseElement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7553:17)
+      at JSXParserMixin.parseExprAtom (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7563:19)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8087:23)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7783:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9522:17)
+      at JSXParserMixin.parseExprListItem (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9199:18)
+      at JSXParserMixin.parseCallExpressionArguments (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8268:24)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8198:29)
+      at JSXParserMixin.parseSubscript (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8126:19)
+      at JSXParserMixin.parseSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8100:19)
+      at JSXParserMixin.parseExprSubscripts (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8091:17)
+      at JSXParserMixin.parseUpdate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8072:21)
+      at JSXParserMixin.parseMaybeUnary (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:8052:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7889:61)
+      at JSXParserMixin.parseExprOps (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7894:23)
+      at JSXParserMixin.parseMaybeConditional (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7871:23)
+      at JSXParserMixin.parseMaybeAssign (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7819:21)
+      at JSXParserMixin.parseExpressionBase (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7767:23)
+      at C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:39
+      at JSXParserMixin.allowInAnd (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9450:16)
+      at JSXParserMixin.parseExpression (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:7763:17)
+      at JSXParserMixin.parseReturnStatement (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10201:28)
+      at JSXParserMixin.parseStatementContent (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9844:21)
+      at JSXParserMixin.parseStatementLike (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9813:17)
+      at JSXParserMixin.parseStatementListItem (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:9793:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10376:61)
+      at JSXParserMixin.parseBlockBody (C:\Users\dell\.cline\data\workspaces\chat\the-gift\node_modules\@babel\parser\lib\index.js:10369:10)
+[2m4:15:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:15:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:16:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:16:48 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:19:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:19:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:34:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:34:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:47:10 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:47:10 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:47:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:48:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:48:41 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m4:53:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m5:00:51 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m5:12:26 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./CertificateModal" from "src/components/Final.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/Final.jsx[39m:6:29
+[33m  21 |  import { EASE, viewportSoft } from "../utils/motion";
+  22 |  import SectionWrapper from "./SectionWrapper";
+  23 |  import CertificateModal from "./CertificateModal";
+     |                                ^
+  24 |  const TILTS = [-4, 3];
+  25 |  function Polaroid({ img, index }) {[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+[2m5:12:26 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./CertificateModal" from "src/components/Final.jsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/components/Final.jsx[39m:6:29
+[33m  21 |  import { EASE, viewportSoft } from "../utils/motion";
+  22 |  import SectionWrapper from "./SectionWrapper";
+  23 |  import CertificateModal from "./CertificateModal";
+     |                                ^
+  24 |  const TILTS = [-4, 3];
+  25 |  function Polaroid({ img, index }) {[39m
+[2m5:12:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/App.jsx, /src/index.css[22m
+[2m5:13:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m5:15:14 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m5:15:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m5:16:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m5:16:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m5:44:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m5:44:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\CertificateModal.jsx, /src/index.css[22m
+[2m5:48:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/data/giftData.js[22m
+[2m5:49:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/data/giftData.js[22m
+[2m5:49:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/data/giftData.js[22m
+[2m5:52:14 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m5:55:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m5:57:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m6:16:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/BirthdayCakeSurprise.jsx, /src/index.css[22m
+[2m6:23:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:23:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Final.jsx, /src/index.css[22m
+[2m6:32:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m6:32:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m6:33:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Story.jsx, /src/index.css[22m
+[2m6:44:20 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m6:44:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m6:47:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m
+[2m6:47:52 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx[22m
+[2m6:48:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx[22m
+[2m6:52:30 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/IntroScreen.jsx, /src/index.css[22m

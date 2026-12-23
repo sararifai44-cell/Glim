@@ -113,7 +113,7 @@ export default function HeroArt({
           sm:right-[13%] sm:text-4xl
         "
       >
-        ✳
+      
       </motion.div>
     </div>
   )
