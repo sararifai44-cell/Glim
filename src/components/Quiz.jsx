@@ -1,7 +1,7 @@
 
 import { useMemo, useState, useEffect } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Heart, Star, Sparkle } from 'lucide-react'
+import { Heart, Star } from 'lucide-react'
 import SectionWrapper, { SectionHeading } from './SectionWrapper'
 import QuizCard from './QuizCard'
 import QuizResult from './QuizResult'
@@ -67,7 +67,6 @@ function Backdrop() {
 
 /** Chapter Four — a playful little love quiz. */
 export default function Quiz({ quiz }) {
-  // Prevent the component from crashing if quiz data is missing.
   if (!quiz || !Array.isArray(quiz.questions) || quiz.questions.length === 0) {
     return null
   }
@@ -137,12 +136,64 @@ function QuizContent({ quiz }) {
       <Backdrop />
 
       <div className="relative mx-auto flex max-w-3xl flex-col items-center">
+
+        {/* Quiz heading */}
         <SectionHeading
           eyebrow={quiz.eyebrow}
-          title={quiz.title}
-          intro={quiz.subtitle}
+          title=""
+          intro=""
           align="center"
         />
+
+        {/* Centered title with cat on the opposite side */}
+        <div className="relative mt-5 w-full max-w-[680px]">
+
+          {/* Cat meme — left side */}
+          <motion.div
+            initial={{ opacity: 0, x: -18, rotate: -5, scale: 0.9 }}
+            whileInView={{ opacity: 1, x: 0, rotate: 0, scale: 1 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+            className="absolute left-0 top-1/2 z-10 w-[76px] -translate-y-1/2 sm:w-[108px] lg:w-[120px]"
+          >
+            <motion.img
+              src="/images/quiz-cat.png"
+              alt="A cat carefully reading the quiz"
+              loading="lazy"
+              className="h-auto w-full object-contain"
+              animate={{ y: [0, -4, 0] }}
+              transition={{
+                duration: 4,
+                repeat: Infinity,
+                ease: 'easeInOut',
+              }}
+            />
+          </motion.div>
+
+          {/* Title */}
+          <motion.h2
+            initial={{ opacity: 0, y: 15 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            className="serif-display mx-auto max-w-[500px] px-16 text-center text-[2.25rem] leading-[1.35] text-ink [text-wrap:balance] sm:px-24 sm:text-[3.1rem] lg:text-[3.4rem]"
+          >
+            {quiz.title}
+          </motion.h2>
+        </div>
+
+        {/* Subtitle */}
+        {quiz.subtitle && (
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.6, delay: 0.12 }}
+            className="mt-3 max-w-[520px] px-5 text-center font-serif text-base leading-relaxed text-ink-soft sm:mt-4 sm:text-lg"
+          >
+            {quiz.subtitle}
+          </motion.p>
+        )}
 
         {/* Ornament between heading and card */}
         <motion.div
@@ -163,6 +214,7 @@ function QuizContent({ quiz }) {
           <span className="h-px w-14 bg-current opacity-40" />
         </motion.div>
 
+        {/* Quiz card */}
         <div className="relative mt-10 w-full">
           <AnimatePresence mode="popLayout">
             {!done ? (

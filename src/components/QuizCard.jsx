@@ -166,7 +166,7 @@ export default function QuizCard({
 
         <span aria-hidden="true" className="mx-auto mt-6 block h-px w-14 bg-gold/60" />
 
-{/* Options — big tappable tiles, slightly tilted, lift on hover */}
+        {/* Options — big tappable tiles, slightly tilted, lift on hover */}
         <div className="mt-8 grid grid-cols-1 gap-3.5 sm:mt-10 sm:grid-cols-2 sm:gap-4">
           {question.options.map((option, i) => {
             const right = revealed && i === question.correct
@@ -209,12 +209,12 @@ export default function QuizCard({
               >
                 {/* Letter badge */}
                 <span
-                  className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl font-serif text-xl transition-all duration-300 ${
+                  className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-rose/15 font-serif text-xl transition-all duration-300 ${
                     right
-                      ? 'rotate-[-6deg] bg-rose text-ivory'
+                      ? 'rotate-[-6deg] bg-rose text-ivory shadow-md shadow-rose/20'
                       : wrong
                         ? 'rotate-[6deg] bg-wine text-ivory'
-                        : 'bg-ivory text-rose group-hover:-rotate-6 group-hover:bg-rose group-hover:text-ivory'
+                        : 'bg-rose-soft/70 text-wine group-hover:-rotate-6 group-hover:bg-rose group-hover:text-ivory'
                   }`}
                 >
                   {LETTERS[i] ?? i + 1}
@@ -254,7 +254,7 @@ export default function QuizCard({
           })}
         </div>
 
-{/* Feedback + next — compact, single line, playful reaction */}
+        {/* Feedback + next — compact, single line, playful reaction */}
         <AnimatePresence>
           {revealed && (
             <motion.div

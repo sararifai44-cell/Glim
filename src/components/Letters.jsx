@@ -7,24 +7,23 @@ import { useReducedMotion } from '../hooks/useReducedMotion'
 import SectionWrapper from './SectionWrapper'
 import LetterReader from './LetterReader'
 
-// Handwritten Arabic face (Aref Ruqaa from Google Fonts), same as the other sections.
 const HAND = { fontFamily: "'Aref Ruqaa', 'Amiri', serif" }
 
-// Slight tilt per envelope, like they were dropped on a table.
 const TILTS = [-0.8, 0.7, -0.5]
 
 const PAPER_NOISE =
   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E\")"
 
-/* -------------------------------------------------------------------------- */
-/*  Wax seal (red when sealed, gold once the letter has been read)            */
-/* -------------------------------------------------------------------------- */
-
 const SEAL_PATH = (() => {
   const points = 36
   const radius = (i) =>
-    28 + Math.sin(i * 2.1) * 1.5 + Math.cos(i * 3.7) * 1.1 + Math.sin(i * 5.3) * 0.5
+    28 +
+    Math.sin(i * 2.1) * 1.5 +
+    Math.cos(i * 3.7) * 1.1 +
+    Math.sin(i * 5.3) * 0.5
+
   let d = ''
+
   for (let i = 0; i <= points; i++) {
     const a = (i / points) * Math.PI * 2
     const r = radius(i % points)
@@ -32,13 +31,13 @@ const SEAL_PATH = (() => {
     const y = 32 + Math.sin(a) * r
     d += `${i === 0 ? 'M' : 'L'}${x.toFixed(2)} ${y.toFixed(2)} `
   }
+
   return `${d}Z`
 })()
 
 const HEART =
   'M32 44 C 18 35 21 24 28 24 C 30 24 31.4 25 32 26.5 C 32.6 25 34 24 36 24 C 43 24 46 35 32 44Z'
 
-/** Wax seal with an embossed heart. `opened` turns it gold (letter already read). */
 function WaxSeal({ opened = false, className = 'h-14 w-14' }) {
   const id = useId().replace(/:/g, '')
   const light = opened ? '#e3c77f' : '#bd4453'
@@ -57,7 +56,9 @@ function WaxSeal({ opened = false, className = 'h-14 w-14' }) {
           <stop offset="1" stopColor={dark} />
         </radialGradient>
       </defs>
+
       <path d={SEAL_PATH} fill={`url(#seal-${id})`} />
+
       <circle
         cx="32"
         cy="32"
@@ -66,7 +67,14 @@ function WaxSeal({ opened = false, className = 'h-14 w-14' }) {
         stroke="rgba(255,255,255,0.2)"
         strokeWidth="1.4"
       />
-      <path d={HEART} fill={heart} stroke="rgba(0,0,0,0.28)" strokeWidth="0.8" />
+
+      <path
+        d={HEART}
+        fill={heart}
+        stroke="rgba(0,0,0,0.28)"
+        strokeWidth="0.8"
+      />
+
       <path
         d="M26.5 27.2 q2.2 -2.2 4.2 0"
         fill="none"
@@ -78,10 +86,6 @@ function WaxSeal({ opened = false, className = 'h-14 w-14' }) {
   )
 }
 
-/* -------------------------------------------------------------------------- */
-/*  Header: a postage stamp that "lands", plus a postmark                     */
-/* -------------------------------------------------------------------------- */
-
 function Stamp({ reduced }) {
   return (
     <motion.span
@@ -89,7 +93,12 @@ function Stamp({ reduced }) {
       initial={reduced ? false : { opacity: 0, scale: 1.35, rotate: -14 }}
       whileInView={{ opacity: 1, scale: 1, rotate: -3 }}
       viewport={viewportOnce}
-      transition={{ type: 'spring', stiffness: 170, damping: 14, delay: 0.1 }}
+      transition={{
+        type: 'spring',
+        stiffness: 170,
+        damping: 14,
+        delay: 0.1,
+      }}
       className="block drop-shadow-[0_6px_8px_rgba(0,0,0,0.35)]"
       style={{
         padding: '5px',
@@ -100,10 +109,18 @@ function Stamp({ reduced }) {
       }}
     >
       <span className="flex h-[70px] w-[50px] flex-col items-center justify-center gap-1.5 bg-[#f3e7d1] outline outline-1 -outline-offset-[3px] outline-[#c9b58e]/70 sm:h-[80px] sm:w-[60px]">
-        <svg viewBox="0 0 64 64" className="h-7 w-7 text-[#a33a4a] sm:h-8 sm:w-8" fill="currentColor">
+        <svg
+          viewBox="0 0 64 64"
+          className="h-7 w-7 text-[#a33a4a] sm:h-8 sm:w-8"
+          fill="currentColor"
+        >
           <path d="M32 52 C 10 38 14 18 25 18 C 28.5 18 31 20 32 23 C 33 20 35.5 18 39 18 C 50 18 54 38 32 52Z" />
         </svg>
-        <span style={HAND} className="text-[11px] leading-none text-[#8a6f45]">
+
+        <span
+          style={HAND}
+          className="text-[11px] leading-none text-[#8a6f45]"
+        >
           بريد
         </span>
       </span>
@@ -133,26 +150,43 @@ function Postmark({ reduced }) {
   )
 }
 
-/* -------------------------------------------------------------------------- */
-/*  Updated Letters Header                                                    */
-/* -------------------------------------------------------------------------- */
-
 function LettersHeader({ eyebrow, title, subtitle, reduced }) {
   return (
     <div className="mx-auto w-full max-w-2xl text-center" dir="rtl">
-      {/* Postal details */}
+      {/* Header illustrations */}
       <motion.div
         initial={reduced ? false : { opacity: 0, y: 12 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={viewportOnce}
         transition={{ duration: 0.7, ease: EASE }}
-        className="mb-7 flex items-center justify-center gap-5 sm:mb-8"
+        className="mb-7 flex items-center justify-center gap-3 sm:mb-8 sm:gap-5"
       >
         <Stamp reduced={reduced} />
+
         <Postmark reduced={reduced} />
+
+        <motion.img
+          src="/images/letter-cat.png"
+          alt=""
+          aria-hidden="true"
+          loading="eager"
+className="h-[95px] w-[95px] object-contain sm:h-[110px] sm:w-[110px]"          animate={
+            reduced
+              ? {}
+              : {
+                  y: [0, -4, 0],
+                  rotate: [0, 2, 0],
+                }
+          }
+          transition={{
+            duration: 4,
+            repeat: Infinity,
+            ease: 'easeInOut',
+          }}
+        />
       </motion.div>
 
-      {/* Chapter label */}
+      {/* Eyebrow */}
       <motion.div
         initial={reduced ? false : { opacity: 0, y: 8 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -161,13 +195,15 @@ function LettersHeader({ eyebrow, title, subtitle, reduced }) {
         className="mb-4 flex items-center justify-center gap-3"
       >
         <span className="h-px w-8 bg-[#d4b98d]/50 sm:w-12" />
+
         <span className="text-sm tracking-[0.12em] text-[#e4cda9] sm:text-base">
           {eyebrow}
         </span>
+
         <span className="h-px w-8 bg-[#d4b98d]/50 sm:w-12" />
       </motion.div>
 
-      {/* Main title */}
+      {/* Title */}
       <motion.h2
         initial={reduced ? false : { opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -192,10 +228,6 @@ function LettersHeader({ eyebrow, title, subtitle, reduced }) {
   )
 }
 
-/* -------------------------------------------------------------------------- */
-/*  A sealed envelope: tap the wax seal to open the letter                    */
-/* -------------------------------------------------------------------------- */
-
 function LetterCard({ letter, index, opened, onOpen, reduced }) {
   const tilt = TILTS[index % TILTS.length]
 
@@ -212,7 +244,6 @@ function LetterCard({ letter, index, opened, onOpen, reduced }) {
       transition={{ duration: 0.85, ease: EASE, delay: index * 0.12 }}
       className="group relative block w-full cursor-pointer overflow-hidden rounded-[4px] border border-[#e4d5b8] bg-[#f8f1e3] text-center shadow-[0_2px_4px_rgba(0,0,0,0.25),0_26px_50px_-24px_rgba(0,0,0,0.65)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#e3cfa6]"
     >
-      {/* Paper grain */}
       <span
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-[0.1] mix-blend-multiply"
@@ -227,6 +258,7 @@ function LetterCard({ letter, index, opened, onOpen, reduced }) {
         aria-hidden="true"
       >
         <path d="M0 0 L50 38 L100 0 Z" fill="#efe3cb" />
+
         <path
           d="M0 0 L50 38 L100 0"
           fill="none"
@@ -236,7 +268,7 @@ function LetterCard({ letter, index, opened, onOpen, reduced }) {
         />
       </svg>
 
-      {/* Wax seal on the tip of the flap */}
+      {/* Wax seal */}
       <span
         className="absolute left-1/2 z-10 -translate-x-1/2 transition-transform duration-500 group-hover:rotate-12"
         style={{ top: '33px' }}
@@ -253,7 +285,10 @@ function LetterCard({ letter, index, opened, onOpen, reduced }) {
           {letter.subject}
         </span>
 
-        <span style={HAND} className="mt-1 block text-lg text-[#7a6a58]">
+        <span
+          style={HAND}
+          className="mt-1 block text-lg text-[#7a6a58]"
+        >
           {letter.date}
         </span>
 
@@ -271,16 +306,13 @@ function LetterCard({ letter, index, opened, onOpen, reduced }) {
   )
 }
 
-/* -------------------------------------------------------------------------- */
-/*  Section                                                                   */
-/* -------------------------------------------------------------------------- */
-
-/** Chapter Three: sealed letters, and a note that appears once all are read. */
 export default function Letters({ letters }) {
   const items = letters.items
   const reduced = useReducedMotion()
+
   const [openIndex, setOpenIndex] = useState(null)
   const [read, setRead] = useState(() => new Set())
+
   const triggerRef = useRef(null)
   const allRead = items.length > 0 && read.size >= items.length
 
@@ -302,7 +334,6 @@ export default function Letters({ letters }) {
       className="overflow-hidden py-14 sm:py-24 lg:py-28"
     >
       <div className="relative">
-        {/* Warm glow behind the envelopes */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute left-1/2 top-1/3 h-[26rem] w-[26rem] -translate-x-1/2 rounded-full bg-[#a33a4a]/25 blur-3xl"
@@ -316,7 +347,8 @@ export default function Letters({ letters }) {
             reduced={reduced}
           />
 
-          <div className="mx-auto mt-10 grid max-w-6xl grid-cols-1 gap-6 sm:mt-14 md:grid-cols-3 md:gap-6">
+          {/* Letter cards */}
+          <div className="mx-auto mt-7 grid max-w-6xl grid-cols-1 gap-6 sm:mt-9 sm:grid-cols-2 md:grid-cols-3 md:gap-6">
             {items.map((letter, i) => (
               <LetterCard
                 key={letter.label}
@@ -329,6 +361,7 @@ export default function Letters({ letters }) {
             ))}
           </div>
 
+          {/* Closing note */}
           <AnimatePresence>
             {allRead && (
               <motion.p
@@ -345,9 +378,13 @@ export default function Letters({ letters }) {
         </div>
       </div>
 
+      {/* Open letter */}
       <AnimatePresence>
         {openIndex !== null && (
-          <LetterReader letter={items[openIndex]} onClose={close} />
+          <LetterReader
+            letter={items[openIndex]}
+            onClose={close}
+          />
         )}
       </AnimatePresence>
     </SectionWrapper>
