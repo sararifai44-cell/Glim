@@ -1,6 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, LazyMotion, m, useReducedMotion } from 'framer-motion'
+// The lightbox card is draggable, which needs framer's heavier feature bundle.
+// Loading it only when the lightbox opens keeps it out of the initial JS.
+const loadDragFeatures = () => import('framer-motion').then((mod) => mod.domMax)
 import { EASE, viewportOnce } from '../utils/motion'
 import SectionWrapper from './SectionWrapper'
 
@@ -61,7 +64,7 @@ function PhotoStack({ images, reduce, onOpen }) {
       {items.map((img, i) => {
         const p = STACK[i]
         return (
-          <motion.button
+          <m.button
             key={img.src}
             type="button"
             onClick={(e) => onOpen(i, e)}
@@ -85,6 +88,8 @@ function PhotoStack({ images, reduce, onOpen }) {
             <img
               src={img.src}
               alt=""
+              loading="lazy"
+              decoding="async"
               draggable={false}
               className="aspect-[3/4] w-full object-cover"
             />
@@ -94,7 +99,7 @@ function PhotoStack({ images, reduce, onOpen }) {
                 className="absolute -top-2 left-1/2 h-3.5 w-9 -translate-x-1/2 rotate-[-6deg] bg-[#d6a9ab]/70 shadow-[0_1px_2px_rgba(65,48,30,0.12)] sm:-top-3 sm:h-5 sm:w-14"
               />
             )}
-          </motion.button>
+          </m.button>
         )
       })}
     </div>
@@ -110,7 +115,7 @@ function BrushUnderline() {
       fill="none"
       aria-hidden="true"
     >
-      <motion.path
+      <m.path
         d="M3 9 C 40 3, 70 12, 110 7 S 180 4, 217 8"
         stroke="currentColor"
         strokeWidth="2.6"
@@ -190,7 +195,7 @@ function Lightbox({ images, start, onClose }) {
   }, [index, images, n])
 
   return createPortal(
-    <motion.div
+    <m.div
       role="dialog"
       aria-modal="true"
       aria-label="عرض الصورة"
@@ -221,7 +226,7 @@ function Lightbox({ images, start, onClose }) {
         onClick={(e) => e.stopPropagation()}
       >
         <AnimatePresence initial={false} custom={dir} mode="popLayout">
-          <motion.figure
+          <m.figure
             key={img.src}
             custom={dir}
             variants={slide}
@@ -241,6 +246,7 @@ function Lightbox({ images, start, onClose }) {
             <img
               src={img.src}
               alt={img.alt}
+              decoding="async"
               draggable={false}
               className="max-h-[66vh] w-full select-none bg-[#e8dfd1] object-contain"
             />
@@ -252,7 +258,7 @@ function Lightbox({ images, start, onClose }) {
                 {img.caption}
               </figcaption>
             )}
-          </motion.figure>
+          </m.figure>
         </AnimatePresence>
       </div>
 
@@ -297,7 +303,7 @@ function Lightbox({ images, start, onClose }) {
           </button>
         </div>
       )}
-    </motion.div>,
+    </m.div>,
     document.body,
   )
 }
@@ -346,7 +352,7 @@ export default function Gallery({ gallery }) {
 
         <div className="relative flex items-center justify-between gap-4 sm:gap-10">
           <div className="min-w-0 max-w-xl">
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={viewportOnce}
@@ -357,9 +363,9 @@ export default function Gallery({ gallery }) {
               <span className="text-base font-medium text-[#8a6f45] sm:text-lg">
                 {gallery.eyebrow}
               </span>
-            </motion.div>
+            </m.div>
 
-            <motion.h2
+            <m.h2
               initial={{ opacity: 0, y: 25 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={viewportOnce}
@@ -367,7 +373,7 @@ export default function Gallery({ gallery }) {
               className="serif-display text-5xl leading-[1.3] text-ink sm:text-6xl lg:text-7xl"
             >
               {gallery.title}
-            </motion.h2>
+            </m.h2>
 
             <BrushUnderline />
           </div>
@@ -375,7 +381,7 @@ export default function Gallery({ gallery }) {
           <PhotoStack images={images} reduce={reduce} onOpen={openAt} />
         </div>
 
-        <motion.p
+        <m.p
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={viewportOnce}
@@ -384,11 +390,11 @@ export default function Gallery({ gallery }) {
           className="relative mt-6 max-w-md text-xl leading-[2] text-[#52443a] [text-wrap:balance] sm:mt-8 sm:text-2xl"
         >
           {gallery.subtitle}
-        </motion.p>
+        </m.p>
       </div>
 
       {/* Album entrance */}
-      <motion.div
+      <m.div
         initial={{ opacity: 0, y: 45, rotate: 0.5 }}
         whileInView={{ opacity: 1, y: 0, rotate: 0 }}
         viewport={viewportOnce}
@@ -416,7 +422,7 @@ export default function Gallery({ gallery }) {
           <div className="pointer-events-none absolute inset-y-0 right-5 w-px bg-white/70 sm:right-7" />
 
           {/* Album header */}
-          <motion.div
+          <m.div
             dir="rtl"
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -427,7 +433,7 @@ export default function Gallery({ gallery }) {
             <span style={HAND} className="text-lg text-[#8a6f45] sm:text-xl">
               {labels.album}
             </span>
-          </motion.div>
+          </m.div>
 
           {/* Photos - Hanging Polaroids */}
           <div className="relative grid grid-cols-2 items-start gap-x-3 gap-y-12 sm:gap-x-8 sm:gap-y-16 lg:gap-x-12 lg:gap-y-20">
@@ -463,7 +469,7 @@ export default function Gallery({ gallery }) {
                   </div>
 
                   {/* Card: hangs from the top and straightens gently on hover */}
-                  <motion.div
+                  <m.div
                     initial={
                       reduce
                         ? { opacity: 0, rotate: tilt }
@@ -523,7 +529,10 @@ export default function Gallery({ gallery }) {
                         <img
                           src={img.src}
                           alt={img.alt}
+                          width={800}
+                          height={1000}
                           loading="lazy"
+                          decoding="async"
                           className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
                         />
                       </button>
@@ -555,7 +564,7 @@ export default function Gallery({ gallery }) {
                       className={`pointer-events-none absolute -bottom-2 right-3 z-10 h-3 w-10 ${tape.bg} shadow-[0_1px_2px_rgba(48,34,24,0.16)] sm:h-4 sm:w-14`}
                       style={{ transform: `rotate(${tape.rot * -0.7}deg)` }}
                     />
-                  </motion.div>
+                  </m.div>
                 </div>
               )
             })}
@@ -574,12 +583,14 @@ export default function Gallery({ gallery }) {
             </span>
           </div>
         </div>
-      </motion.div>
+      </m.div>
 
       {/* Lightbox */}
       <AnimatePresence>
         {openIndex !== null && (
-          <Lightbox images={images} start={openIndex} onClose={close} />
+          <LazyMotion features={loadDragFeatures}>
+            <Lightbox images={images} start={openIndex} onClose={close} />
+          </LazyMotion>
         )}
       </AnimatePresence>
     </SectionWrapper>

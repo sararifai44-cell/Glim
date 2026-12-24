@@ -1,6 +1,6 @@
 
 import { useRef } from 'react'
-import { motion, useScroll, useTransform } from 'framer-motion'
+import { m, useScroll, useTransform } from 'framer-motion'
 import { ArrowDown, Sparkles } from 'lucide-react'
 import { EASE } from '../utils/motion'
 import { useReducedMotion } from '../hooks/useReducedMotion'
@@ -35,14 +35,23 @@ export default function Hero({ hero, monogram }) {
   })
 
   const handleEnterStory = () => {
-    const nextSection = ref.current?.nextElementSibling
+    // The next chapter is code-split; if it is still streaming in, retry for
+    // a few frames instead of doing nothing.
+    let attempts = 0
+    const scroll = () => {
+      const nextSection =
+        ref.current?.nextElementSibling || document.getElementById('story')
 
-    if (!nextSection) return
-
-    nextSection.scrollIntoView({
-      behavior: reduced ? 'auto' : 'smooth',
-      block: 'start',
-    })
+      if (nextSection) {
+        nextSection.scrollIntoView({
+          behavior: reduced ? 'auto' : 'smooth',
+          block: 'start',
+        })
+      } else if (attempts++ < 40) {
+        requestAnimationFrame(scroll)
+      }
+    }
+    requestAnimationFrame(scroll)
   }
 
   return (
@@ -88,7 +97,7 @@ export default function Hero({ hero, monogram }) {
         />
 
         {/* Top details */}
-        <motion.div
+        <m.div
           {...enter(0.5)}
           className="
             absolute left-5 right-5 top-5 z-30
@@ -110,10 +119,10 @@ export default function Hero({ hero, monogram }) {
           ">
             GLIM
           </span>
-        </motion.div>
+        </m.div>
 
         {/* Main content */}
-        <motion.div
+        <m.div
           style={reduced ? undefined : { y: textY }}
           className="
             absolute inset-x-0 bottom-0 z-20
@@ -124,12 +133,12 @@ export default function Hero({ hero, monogram }) {
           "
           dir="rtl"
         >
-          <motion.div
+          <m.div
             {...enter(0.65)}
             className="mb-4 flex items-center gap-3"
           >
       
-          </motion.div>
+          </m.div>
 
           {/* Headline */}
           <h1
@@ -155,7 +164,7 @@ export default function Hero({ hero, monogram }) {
                       overflow-hidden pb-[0.08em] align-bottom
                     "
                   >
-                    <motion.span
+                    <m.span
                       initial={reduced ? false : { y: '110%', opacity: 0 }}
                       animate={{ y: '0%', opacity: 1 }}
                       transition={{
@@ -168,7 +177,7 @@ export default function Hero({ hero, monogram }) {
                       className="inline-block"
                     >
                       {word}
-                    </motion.span>
+                    </m.span>
                   </span>
                 ))}
               </span>
@@ -184,7 +193,7 @@ export default function Hero({ hero, monogram }) {
                       overflow-hidden pb-[0.1em] align-bottom
                     "
                   >
-                    <motion.span
+                    <m.span
                       initial={reduced ? false : { y: '110%', opacity: 0 }}
                       animate={{ y: '0%', opacity: 1 }}
                       transition={{
@@ -195,7 +204,7 @@ export default function Hero({ hero, monogram }) {
                       className="inline-block"
                     >
                       {word}
-                    </motion.span>
+                    </m.span>
                   </span>
                 ))}
               </span>
@@ -203,7 +212,7 @@ export default function Hero({ hero, monogram }) {
           </h1>
 
           {/* Subtitle and initials */}
-          <motion.div
+          <m.div
             {...enter(1.7)}
             className="
               mt-5 flex w-full max-w-2xl
@@ -252,10 +261,10 @@ export default function Hero({ hero, monogram }) {
                 bg-[#e8c59e]/55
               " />
             </div>
-          </motion.div>
+          </m.div>
 
           {/* Centered button */}
-          <motion.button
+          <m.button
             type="button"
             onClick={handleEnterStory}
             {...enter(1.9)}
@@ -285,8 +294,8 @@ export default function Hero({ hero, monogram }) {
                 group-hover:w-full
               " />
             </span>
-          </motion.button>
-        </motion.div>
+          </m.button>
+        </m.div>
 
         {/* Scene number */}
         <div className="

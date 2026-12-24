@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { EASE } from '../utils/motion'
 
 /** Full-screen chapter index shown on phones/tablets. */
@@ -11,7 +11,7 @@ export default function MobileIndex({ sections, labels, monogram, active, onClos
   }, [onClose])
 
   return (
-    <motion.div
+    <m.div
       className="fixed inset-0 z-[70] flex flex-col bg-ivory px-6 pb-10 pt-6 lg:hidden"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -35,7 +35,7 @@ export default function MobileIndex({ sections, labels, monogram, active, onClos
 
       <nav className="mt-6 flex flex-1 flex-col justify-center">
         {sections.map((s, i) => (
-          <motion.button
+          <m.button
             key={s.id}
             type="button"
             onClick={() => onGo(s.id)}
@@ -55,13 +55,13 @@ export default function MobileIndex({ sections, labels, monogram, active, onClos
             <span
               className={`block h-1.5 w-1.5 rounded-full ${active === s.id ? 'bg-gold' : 'bg-ink/15'}`}
             />
-          </motion.button>
+          </m.button>
         ))}
       </nav>
 
       <p className="eyebrow text-center text-[0.6rem] text-ink-soft/60">
         دوسي على فصل لتنطي لهونيك
       </p>
-    </motion.div>
+    </m.div>
   )
 }

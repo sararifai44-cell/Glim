@@ -1,7 +1,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { X, Sparkles, RotateCcw } from 'lucide-react'
 import { EASE, viewportSoft } from '../utils/motion'
 import { useReducedMotion } from '../hooks/useReducedMotion'
@@ -48,7 +48,7 @@ function PartyBackdrop({ reduced }) {
       <div className="absolute -bottom-20 left-10 h-72 w-72 rounded-full bg-cream blur-3xl" />
 
       {stars.map((s, i) => (
-        <motion.span
+        <m.span
           key={`s-${i}`}
           className="absolute text-gold/45"
           style={{ left: s.left, top: s.top }}
@@ -69,11 +69,11 @@ function PartyBackdrop({ reduced }) {
           }}
         >
           <Sparkles size={s.size} strokeWidth={1.3} />
-        </motion.span>
+        </m.span>
       ))}
 
       {dots.map((d, i) => (
-        <motion.span
+        <m.span
           key={`d-${i}`}
           className={`absolute rounded-full ${d.color} opacity-25`}
           style={{ left: d.left, top: d.top, width: d.size, height: d.size }}
@@ -124,10 +124,10 @@ function GreetingDialog({
     }
   }, [onClose])
 
-  const certificateImage = `${import.meta.env.BASE_URL}images/Vintage%20Cat%20Celebration%20Certificate.png`
+  const certificateImage = `${import.meta.env.BASE_URL}images/certificate.webp`
 
   return createPortal(
-    <motion.div
+    <m.div
       role="dialog"
       aria-modal="true"
       aria-label={fillName(hidden.title, recipient)}
@@ -139,7 +139,7 @@ function GreetingDialog({
       transition={{ duration: 0.25 }}
       onClick={onClose}
     >
-      <motion.div
+      <m.div
         initial={
           reduced
             ? { opacity: 0 }
@@ -186,7 +186,7 @@ function GreetingDialog({
         </p>
 
         {/* Certificate image */}
-        <motion.div
+        <m.div
           initial={reduced ? false : { opacity: 0, y: 14, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{
@@ -199,10 +199,14 @@ function GreetingDialog({
           <img
             src={certificateImage}
             alt="شهادة الاحتفال"
+            width={1200}
+            height={800}
+            loading="lazy"
+            decoding="async"
             draggable="false"
             className="block h-auto max-h-[48vh] w-full rounded-md object-contain shadow-[0_12px_35px_rgba(61,22,32,0.14)]"
           />
-        </motion.div>
+        </m.div>
 
         {(hidden.signature || hidden.signedBy) && (
           <div className="relative mt-5 flex flex-col items-center gap-0.5">
@@ -221,7 +225,7 @@ function GreetingDialog({
 
         {/* Actions */}
         <div className="relative mt-6 flex flex-wrap items-center justify-center gap-2.5">
-          <motion.button
+          <m.button
             type="button"
             onClick={onReplay}
             whileTap={{ scale: 0.97 }}
@@ -229,7 +233,7 @@ function GreetingDialog({
           >
             <RotateCcw size={14} strokeWidth={2} className="text-gold" />
             {replayLabel}
-          </motion.button>
+          </m.button>
 
           <button
             type="button"
@@ -239,8 +243,8 @@ function GreetingDialog({
             {doneLabel ?? 'إغلاق'}
           </button>
         </div>
-      </motion.div>
-    </motion.div>,
+      </m.div>
+    </m.div>,
     document.body,
   )
 }
@@ -289,7 +293,7 @@ export default function BirthdayCakeSurprise({ cake }) {
 
       <div className="relative mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-14">
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-          <motion.p
+          <m.p
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={viewportSoft}
@@ -299,9 +303,9 @@ export default function BirthdayCakeSurprise({ cake }) {
             <span className="block h-px w-8 bg-gold/60" />
             {cake.eyebrow}
             <span className="block h-px w-8 bg-gold/60" />
-          </motion.p>
+          </m.p>
 
-          <motion.h2
+          <m.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={viewportSoft}
@@ -309,9 +313,9 @@ export default function BirthdayCakeSurprise({ cake }) {
             className="serif-display mt-2 text-[2.4rem] leading-tight text-ink sm:text-5xl lg:text-[4rem]"
           >
             {cake.title}
-          </motion.h2>
+          </m.h2>
 
-          <motion.p
+          <m.p
             initial={{ opacity: 0, y: 14 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={viewportSoft}
@@ -319,7 +323,7 @@ export default function BirthdayCakeSurprise({ cake }) {
             className="mt-2.5 max-w-xl font-serif text-lg italic leading-snug text-ink-soft sm:text-2xl"
           >
             {fillName(cake.message, cake.recipient)}
-          </motion.p>
+          </m.p>
         </div>
 
         {/* Spotlight card */}
@@ -343,7 +347,7 @@ export default function BirthdayCakeSurprise({ cake }) {
         {/* Reopen greeting button after closing */}
         <AnimatePresence>
           {greetingSeen && !dialogOpen && (
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 8 }}
@@ -357,7 +361,7 @@ export default function BirthdayCakeSurprise({ cake }) {
               >
                 {cake.hidden?.eyebrow ?? 'افتحي الرسالة'}
               </button>
-            </motion.div>
+            </m.div>
           )}
         </AnimatePresence>
       </div>

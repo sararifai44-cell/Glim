@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./fonts.css";
 
 /* ─────────────────────────  DESIGN TOKENS  ─────────────────────────
    Colors are CSS variables populated from giftData.theme in App.jsx,

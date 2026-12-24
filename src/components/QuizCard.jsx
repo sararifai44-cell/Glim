@@ -1,6 +1,6 @@
 
 import { useMemo } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { ArrowLeft, Check, X, Heart } from 'lucide-react'
 import { EASE } from '../utils/motion'
 
@@ -20,7 +20,7 @@ function ProgressRing({ step, total }) {
     <div className="relative flex h-14 w-14 shrink-0 items-center justify-center">
       <svg viewBox="0 0 60 60" className="h-14 w-14 -rotate-90">
         <circle cx="30" cy="30" r={r} fill="none" stroke="var(--c-cream)" strokeWidth="3.5" />
-        <motion.circle
+        <m.circle
           cx="30"
           cy="30"
           r={r}
@@ -71,7 +71,7 @@ function HeartBurst({ active }) {
       <AnimatePresence>
         {active &&
           bits.map((b, i) => (
-            <motion.span
+            <m.span
               key={i}
               className="absolute"
               style={{ color: b.color }}
@@ -87,7 +87,7 @@ function HeartBurst({ active }) {
               transition={{ duration: 1.3, delay: b.delay, ease: EASE }}
             >
               <Heart size={b.size} className="fill-current" />
-            </motion.span>
+            </m.span>
           ))}
       </AnimatePresence>
     </span>
@@ -111,7 +111,7 @@ export default function QuizCard({
   const isCorrect = revealed && picked === question.correct
 
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 40, scale: 0.95 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       exit={{ opacity: 0, y: -30, scale: 0.95 }}
@@ -129,7 +129,7 @@ export default function QuizCard({
 
           <div className="flex items-center gap-1.5" aria-hidden="true">
             {Array.from({ length: total }, (_, i) => (
-              <motion.span
+              <m.span
                 key={i}
                 initial={false}
                 animate={{
@@ -148,13 +148,13 @@ export default function QuizCard({
                         : 'fill-none text-rose-soft'
                   }
                 />
-              </motion.span>
+              </m.span>
             ))}
           </div>
         </div>
 
         {/* Question — the visual hero of the card */}
-        <motion.h3
+        <m.h3
           key={`question-${step}`}
           initial={{ opacity: 0, y: 16, rotate: -0.6 }}
           animate={{ opacity: 1, y: 0, rotate: 0 }}
@@ -162,7 +162,7 @@ export default function QuizCard({
           className="serif-display mt-8 text-center text-[2rem] leading-[1.35] text-ink [text-wrap:balance] sm:mt-10 sm:text-[2.9rem]"
         >
           {question.question}
-        </motion.h3>
+        </m.h3>
 
         <span aria-hidden="true" className="mx-auto mt-6 block h-px w-14 bg-gold/60" />
 
@@ -176,7 +176,7 @@ export default function QuizCard({
             const tilt = TILTS[i % TILTS.length]
 
             return (
-              <motion.button
+              <m.button
                 key={option}
                 type="button"
                 onClick={() => onPick(i)}
@@ -226,30 +226,30 @@ export default function QuizCard({
 
                 <AnimatePresence>
                   {right && (
-                    <motion.span
+                    <m.span
                       initial={{ scale: 0, rotate: -50 }}
                       animate={{ scale: 1, rotate: 10 }}
                       transition={{ type: 'spring', stiffness: 320, damping: 12 }}
                       className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-rose text-ivory"
                     >
                       <Check size={16} strokeWidth={3} />
-                    </motion.span>
+                    </m.span>
                   )}
                   {wrong && (
-                    <motion.span
+                    <m.span
                       initial={{ scale: 0, rotate: 50 }}
                       animate={{ scale: 1, rotate: -8 }}
                       transition={{ type: 'spring', stiffness: 320, damping: 12 }}
                       className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-wine text-ivory"
                     >
                       <X size={16} strokeWidth={3} />
-                    </motion.span>
+                    </m.span>
                   )}
                 </AnimatePresence>
 
                 {/* Heart burst on a correct pick */}
                 <HeartBurst active={right} />
-              </motion.button>
+              </m.button>
             )
           })}
         </div>
@@ -257,7 +257,7 @@ export default function QuizCard({
         {/* Feedback + next — compact, single line, playful reaction */}
         <AnimatePresence>
           {revealed && (
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 10 }}
@@ -265,7 +265,7 @@ export default function QuizCard({
               className="mt-7 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-rose-soft/60 bg-cream/60 px-5 py-4 sm:flex-row sm:gap-6 sm:px-6"
             >
               <div className="flex items-center gap-3">
-                <motion.span
+                <m.span
                   initial={{ scale: 0, rotate: isCorrect ? -30 : 30 }}
                   animate={{ scale: 1, rotate: 0 }}
                   transition={{ type: 'spring', stiffness: 300, damping: 12 }}
@@ -278,7 +278,7 @@ export default function QuizCard({
                   ) : (
                     <X size={18} strokeWidth={3} />
                   )}
-                </motion.span>
+                </m.span>
 
                 <div>
                   {/* Funny reaction capsule */}
@@ -295,7 +295,7 @@ export default function QuizCard({
                 </div>
               </div>
 
-              <motion.button
+              <m.button
                 type="button"
                 onClick={onNext}
                 whileHover={{ scale: 1.05, y: -2, rotate: -1 }}
@@ -316,11 +316,11 @@ export default function QuizCard({
                     />
                   </>
                 )}
-              </motion.button>
-            </motion.div>
+              </m.button>
+            </m.div>
           )}
         </AnimatePresence>
       </div>
-    </motion.div>
+    </m.div>
   )
 }

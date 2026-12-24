@@ -1,5 +1,5 @@
 
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { useState } from 'react'
 import { EASE } from '../utils/motion'
 import { useActiveSection } from '../hooks/useActiveSection'
@@ -20,18 +20,27 @@ export default function Navigation({ sections, monogram, labels, visible }) {
   const go = (id) => {
     setOpen(false)
 
-    requestAnimationFrame(() => {
-      document.getElementById(id)?.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start',
-      })
-    })
+    // Sections are code-split; if a chapter is still streaming in, retry for
+    // a few frames instead of doing nothing.
+    let attempts = 0
+    const scroll = () => {
+      const el = document.getElementById(id)
+      if (el) {
+        el.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        })
+      } else if (attempts++ < 40) {
+        requestAnimationFrame(scroll)
+      }
+    }
+    requestAnimationFrame(scroll)
   }
 
   return (
     <>
       {/* Desktop navigation rail */}
-      <motion.nav
+      <m.nav
         aria-label="الفصول"
         initial={{ opacity: 0, x: 24 }}
         animate={{
@@ -98,12 +107,12 @@ export default function Navigation({ sections, monogram, labels, visible }) {
             </button>
           )
         })}
-      </motion.nav>
+      </m.nav>
 
       {/* Mobile menu button — hidden during hero */}
       <AnimatePresence>
         {visible && active !== 'hero' && (
-          <motion.button
+          <m.button
             type="button"
             onClick={() => setOpen(true)}
             aria-label="افتح قائمة الفصول"
@@ -125,7 +134,7 @@ export default function Navigation({ sections, monogram, labels, visible }) {
               <span className="block h-px w-4 bg-ink/80" />
               <span className="block h-px w-2.5 self-end bg-gold" />
             </span>
-          </motion.button>
+          </m.button>
         )}
       </AnimatePresence>
 

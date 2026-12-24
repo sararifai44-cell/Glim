@@ -1,9 +1,10 @@
 
 import { useId, useRef, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { MailOpen } from 'lucide-react'
 import { EASE, viewportOnce } from '../utils/motion'
 import { useReducedMotion } from '../hooks/useReducedMotion'
+import { useOnScreen } from '../hooks/useOnScreen'
 import SectionWrapper from './SectionWrapper'
 import LetterReader from './LetterReader'
 
@@ -88,7 +89,7 @@ function WaxSeal({ opened = false, className = 'h-14 w-14' }) {
 
 function Stamp({ reduced }) {
   return (
-    <motion.span
+    <m.span
       aria-hidden="true"
       initial={reduced ? false : { opacity: 0, scale: 1.35, rotate: -14 }}
       whileInView={{ opacity: 1, scale: 1, rotate: -3 }}
@@ -124,13 +125,13 @@ function Stamp({ reduced }) {
           بريد
         </span>
       </span>
-    </motion.span>
+    </m.span>
   )
 }
 
 function Postmark({ reduced }) {
   return (
-    <motion.svg
+    <m.svg
       aria-hidden="true"
       viewBox="0 0 80 40"
       className="h-8 w-16 text-rose-soft/60 sm:h-10 sm:w-20"
@@ -146,15 +147,17 @@ function Postmark({ reduced }) {
       {[6, 15, 24, 33].map((y) => (
         <path key={y} d={`M2 ${y} q10 -6 19 0 t19 0 t19 0 t19 0`} />
       ))}
-    </motion.svg>
+    </m.svg>
   )
 }
 
 function LettersHeader({ eyebrow, title, subtitle, reduced }) {
+  // Pause the cat's idle bobbing while the header is scrolled out of view.
+  const [catRef, catOnScreen] = useOnScreen({ rootMargin: '80px' })
   return (
     <div className="mx-auto w-full max-w-2xl text-center" dir="rtl">
       {/* Header illustrations */}
-      <motion.div
+      <m.div
         initial={reduced ? false : { opacity: 0, y: 12 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={viewportOnce}
@@ -165,13 +168,17 @@ function LettersHeader({ eyebrow, title, subtitle, reduced }) {
 
         <Postmark reduced={reduced} />
 
-        <motion.img
-          src="/images/letter-cat.png"
+        <m.img
+          ref={catRef}
+          src="/images/letter-cat.webp"
           alt=""
           aria-hidden="true"
-          loading="eager"
+          width={360}
+          height={333}
+          loading="lazy"
+          decoding="async"
 className="h-[95px] w-[95px] object-contain sm:h-[110px] sm:w-[110px]"          animate={
-            reduced
+            reduced || !catOnScreen
               ? {}
               : {
                   y: [0, -4, 0],
@@ -184,10 +191,10 @@ className="h-[95px] w-[95px] object-contain sm:h-[110px] sm:w-[110px]"          
             ease: 'easeInOut',
           }}
         />
-      </motion.div>
+      </m.div>
 
       {/* Eyebrow */}
-      <motion.div
+      <m.div
         initial={reduced ? false : { opacity: 0, y: 8 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={viewportOnce}
@@ -201,10 +208,10 @@ className="h-[95px] w-[95px] object-contain sm:h-[110px] sm:w-[110px]"          
         </span>
 
         <span className="h-px w-8 bg-[#d4b98d]/50 sm:w-12" />
-      </motion.div>
+      </m.div>
 
       {/* Title */}
-      <motion.h2
+      <m.h2
         initial={reduced ? false : { opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={viewportOnce}
@@ -212,10 +219,10 @@ className="h-[95px] w-[95px] object-contain sm:h-[110px] sm:w-[110px]"          
         className="serif-display text-[2.6rem] leading-[1.3] text-ivory sm:text-6xl lg:text-7xl"
       >
         {title}
-      </motion.h2>
+      </m.h2>
 
       {/* Subtitle */}
-      <motion.p
+      <m.p
         initial={reduced ? false : { opacity: 0, y: 14 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={viewportOnce}
@@ -223,7 +230,7 @@ className="h-[95px] w-[95px] object-contain sm:h-[110px] sm:w-[110px]"          
         className="mx-auto mt-4 max-w-sm text-base leading-[1.9] text-rose-soft [text-wrap:balance] sm:mt-5 sm:text-lg"
       >
         {subtitle}
-      </motion.p>
+      </m.p>
     </div>
   )
 }
@@ -232,7 +239,7 @@ function LetterCard({ letter, index, opened, onOpen, reduced }) {
   const tilt = TILTS[index % TILTS.length]
 
   return (
-    <motion.button
+    <m.button
       type="button"
       onClick={onOpen}
       aria-label={`${letter.label}: ${letter.subject}`}
@@ -302,7 +309,7 @@ function LetterCard({ letter, index, opened, onOpen, reduced }) {
           {opened ? 'اقرأها مرة تانية' : 'افتح الرسالة'}
         </span>
       </span>
-    </motion.button>
+    </m.button>
   )
 }
 
@@ -364,7 +371,7 @@ export default function Letters({ letters }) {
           {/* Closing note */}
           <AnimatePresence>
             {allRead && (
-              <motion.p
+              <m.p
                 initial={reduced ? false : { opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.9, ease: EASE, delay: 0.3 }}
@@ -372,7 +379,7 @@ export default function Letters({ letters }) {
                 className="mx-auto mt-12 max-w-xl text-center text-3xl leading-snug text-rose-soft [text-wrap:balance] sm:mt-14 sm:text-4xl"
               >
                 {letters.closingNote}
-              </motion.p>
+              </m.p>
             )}
           </AnimatePresence>
         </div>

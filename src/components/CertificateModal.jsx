@@ -1,7 +1,7 @@
 
 import { useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { X } from 'lucide-react'
 import { EASE } from '../utils/motion'
 import { useReducedMotion } from '../hooks/useReducedMotion'
@@ -30,10 +30,10 @@ function CertificateContent({ onClose }) {
     }
   }, [onClose])
 
-  const certificateImage = `${import.meta.env.BASE_URL}images/Vintage Cat Celebration Certificate.png`
+  const certificateImage = `${import.meta.env.BASE_URL}images/certificate.webp`
 
   return createPortal(
-    <motion.div
+    <m.div
       className="fixed inset-0 z-[110] flex items-center justify-center overflow-y-auto bg-ink/80 px-3 py-6 backdrop-blur-sm sm:px-6"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -41,7 +41,7 @@ function CertificateContent({ onClose }) {
       transition={{ duration: 0.3 }}
       onClick={onClose}
     >
-      <motion.div
+      <m.div
         role="dialog"
         aria-modal="true"
         aria-label="شهادة تقدير"
@@ -71,11 +71,14 @@ function CertificateContent({ onClose }) {
         <img
           src={certificateImage}
           alt="شهادة أجمل بنت بالعالم"
+          width={1200}
+          height={800}
+          decoding="async"
           draggable="false"
           className="block h-auto max-h-[85vh] w-full rounded-sm object-contain shadow-2xl"
         />
-      </motion.div>
-    </motion.div>,
+      </m.div>
+    </m.div>,
     document.body,
   )
 }

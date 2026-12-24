@@ -1,8 +1,8 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { shade } from '../utils/confetti'
 
 /** One candle (x = centre in the 400-wide viewBox): striped body, wick, flame or smoke. */
-export default function Candle({ x, index, colors, lit, delay }) {
+export default function Candle({ x, index, colors, lit, delay, active = true }) {
   const clipId = `cake-candle-${index}`
   const stripes = [156, 170, 184, 198]
   return (
@@ -31,13 +31,17 @@ export default function Candle({ x, index, colors, lit, delay }) {
       {lit ? (
         <g>
           <ellipse cx={x} cy={127} rx="28" ry="32" fill="url(#cake-glow)" opacity="0.8" />
-          <motion.g
+          <m.g
             style={{ transformOrigin: `${x}px 140px` }}
-            animate={{
-              scaleY: [1, 1.09, 0.94, 1.05, 1],
-              scaleX: [1, 0.95, 1.04, 0.97, 1],
-              rotate: [-2.5, 2, -1.5, 2.5, 0],
-            }}
+            animate={
+              active
+                ? {
+                    scaleY: [1, 1.09, 0.94, 1.05, 1],
+                    scaleX: [1, 0.95, 1.04, 0.97, 1],
+                    rotate: [-2.5, 2, -1.5, 2.5, 0],
+                  }
+                : undefined
+            }
             transition={{ duration: 1.5 + (index % 3) * 0.25, repeat: Infinity, ease: 'easeInOut', delay }}
           >
             <path
@@ -48,11 +52,11 @@ export default function Candle({ x, index, colors, lit, delay }) {
               d={`M${x} 116 C${x + 4.6} 122 ${x + 4.6} 128 ${x} 135 C${x - 4.6} 128 ${x - 4.6} 122 ${x} 116 Z`}
               fill={colors.flameCore}
             />
-          </motion.g>
+          </m.g>
         </g>
       ) : (
         <g>
-          <motion.path
+          <m.path
             d={`M${x} 138 C${x - 6} 132 ${x + 6} 126 ${x} 117`}
             fill="none"
             stroke="#c9b7a8"
@@ -62,7 +66,7 @@ export default function Candle({ x, index, colors, lit, delay }) {
             animate={{ opacity: [0.6, 0.35, 0], y: [0, -6, -16] }}
             transition={{ duration: 2.6, ease: 'easeOut', delay }}
           />
-          <motion.path
+          <m.path
             d={`M${x} 138 C${x + 5} 133 ${x - 4} 128 ${x + 2} 120`}
             fill="none"
             stroke="#d8c8bb"

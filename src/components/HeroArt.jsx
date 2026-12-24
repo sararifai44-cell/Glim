@@ -1,17 +1,22 @@
 
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { EASE } from '../utils/motion'
+import { useOnScreen } from '../hooks/useOnScreen'
 
 export default function HeroArt({
   hero,
   reduced = false,
   imageY,
 }) {
+  // Pause the endless ambient loops while the hero is scrolled off-screen.
+  const [rootRef, onScreen] = useOnScreen()
+  const loop = !reduced && onScreen
+
   return (
-    <div className="absolute inset-0 overflow-hidden bg-[#382a24]">
+    <div ref={rootRef} className="absolute inset-0 overflow-hidden bg-[#382a24]">
 
       {/* Main photograph */}
-      <motion.div
+      <m.div
         initial={reduced ? false : { opacity: 0, scale: 1.12 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{
@@ -20,18 +25,22 @@ export default function HeroArt({
         }}
         className="absolute inset-0"
       >
-        <motion.img
+        <m.img
           src={hero.portrait}
+          srcSet={hero.portraitSrcSet}
+          sizes="100vw"
           alt={hero.portraitAlt || ''}
+          width={1116}
+          height={1410}
           draggable="false"
           loading="eager"
           fetchPriority="high"
           decoding="async"
           style={reduced ? undefined : { y: imageY }}
           animate={
-            reduced
-              ? undefined
-              : { scale: [1, 1.045, 1] }
+            loop
+              ? { scale: [1, 1.045, 1] }
+              : undefined
           }
           transition={{
             duration: 18,
@@ -43,7 +52,7 @@ export default function HeroArt({
             object-[center_45%]
           "
         />
-      </motion.div>
+      </m.div>
 
       {/* Warm cinematic color */}
       <div
@@ -55,15 +64,15 @@ export default function HeroArt({
       />
 
       {/* Soft cinematic lighting */}
-      <motion.div
+      <m.div
         aria-hidden="true"
         animate={
-          reduced
-            ? undefined
-            : {
+          loop
+            ? {
                 opacity: [0.08, 0.22, 0.08],
                 scale: [1, 1.12, 1],
               }
+            : undefined
         }
         transition={{
           duration: 9,
@@ -91,15 +100,15 @@ export default function HeroArt({
       />
 
       {/* Floating star */}
-      <motion.div
+      <m.div
         animate={
-          reduced
-            ? undefined
-            : {
+          loop
+            ? {
                 y: [0, -9, 0],
                 rotate: [0, 12, -5, 0],
                 opacity: [0.65, 1, 0.65],
               }
+            : undefined
         }
         transition={{
           duration: 5.5,
@@ -114,7 +123,7 @@ export default function HeroArt({
         "
       >
       
-      </motion.div>
+      </m.div>
     </div>
   )
 }

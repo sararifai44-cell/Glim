@@ -1,5 +1,5 @@
 
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { EASE } from '../utils/motion'
 import { useReducedMotion } from '../hooks/useReducedMotion'
 
@@ -28,7 +28,7 @@ export default function RevealText({
             pb-[0.12em] align-bottom
           "
         >
-          <motion.span
+          <m.span
             initial={{
               y: '110%',
               opacity: 0,
@@ -50,7 +50,7 @@ export default function RevealText({
           >
             {word}
             {i < words.length - 1 ? '\u00A0' : ''}
-          </motion.span>
+          </m.span>
         </span>
       ))}
     </Tag>

@@ -1,6 +1,6 @@
 
 import { useEffect, useRef } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { X } from 'lucide-react'
 import { EASE } from '../utils/motion'
 import { useLockBodyScroll } from '../hooks/useLockBodyScroll'
@@ -25,7 +25,7 @@ export default function LetterReader({ letter, onClose }) {
   }, [])
 
   return (
-    <motion.div
+    <m.div
       className="fixed inset-0 z-[75] overflow-y-auto bg-[#241018]/85 px-4 py-12 backdrop-blur-md sm:px-6"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -55,7 +55,7 @@ export default function LetterReader({ letter, onClose }) {
 
       {/* Letter container */}
       <div className="relative flex min-h-[calc(100vh-6rem)] items-center justify-center">
-        <motion.article
+        <m.article
           dir="rtl"
           initial={{ opacity: 0, y: 35, scale: 0.96, rotate: -0.5 }}
           animate={{ opacity: 1, y: 0, scale: 1, rotate: 0 }}
@@ -110,14 +110,14 @@ export default function LetterReader({ letter, onClose }) {
           </div>
 
           {/* Subject */}
-          <motion.h3
+          <m.h3
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: EASE, delay: 0.15 }}
             className="serif-display relative mt-7 text-[2.15rem] leading-[1.4] text-[#35251f] sm:mt-8 sm:text-[2.8rem]"
           >
             {letter.subject}
-          </motion.h3>
+          </m.h3>
 
           {/* Small divider */}
           <div className="relative mt-3 h-px w-10 bg-[#b7955e]/60" />
@@ -125,7 +125,7 @@ export default function LetterReader({ letter, onClose }) {
           {/* Message paragraphs */}
           <div className="relative mt-6 space-y-4 sm:mt-7 sm:space-y-5">
             {letter.paragraphs.map((p, i) => (
-              <motion.p
+              <m.p
                 key={i}
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -137,12 +137,12 @@ export default function LetterReader({ letter, onClose }) {
                 className="font-serif text-[1.08rem] leading-[2] text-[#493a32] sm:text-[1.18rem] sm:leading-[2]"
               >
                 {p}
-              </motion.p>
+              </m.p>
             ))}
           </div>
 
           {/* Signature */}
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: EASE, delay: 0.5 }}
@@ -161,9 +161,9 @@ export default function LetterReader({ letter, onClose }) {
               </span>
               <span className="mb-1 text-xl text-[#a34d5b]">♡</span>
             </div>
-          </motion.div>
-        </motion.article>
+          </m.div>
+        </m.article>
       </div>
-    </motion.div>
+    </m.div>
   )
 }

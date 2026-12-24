@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { EASE } from '../utils/motion'
 import SectionWrapper from './SectionWrapper'
 import { useReducedMotion } from '../hooks/useReducedMotion'
@@ -63,7 +63,7 @@ function getDuration(now) {
 function CounterUnit({ value, label, reduced, size = 'normal' }) {
   return (
     <div className="flex min-w-0 flex-col items-center">
-      <motion.span
+      <m.span
         key={value}
         initial={reduced ? false : { opacity: 0.4, y: 4 }}
         animate={{ opacity: 1, y: 0 }}
@@ -75,7 +75,7 @@ function CounterUnit({ value, label, reduced, size = 'normal' }) {
         }`}
       >
         {String(value).padStart(2, '0')}
-      </motion.span>
+      </m.span>
 
       <span className="mt-2 text-[10px] tracking-[0.16em] text-[#947b69] sm:text-[11px]">
         {label}
@@ -97,7 +97,7 @@ function RelationshipCounter({ reduced }) {
   }, [])
 
   return (
-    <motion.div
+    <m.div
       initial={reduced ? false : { opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
@@ -117,10 +117,13 @@ function RelationshipCounter({ reduced }) {
         <div className="relative">
 
           {/* Gift kitten */}
-          <motion.img
-            src="/images/counter-cat.webp"
+          <m.img
+            src="/images/counter-cat-opt.webp"
             alt="A little kitten bringing flowers and a gift"
+            width={480}
+            height={610}
             loading="lazy"
+            decoding="async"
             initial={reduced ? false : { opacity: 0, y: 12, scale: 0.94 }}
             whileInView={{ opacity: 1, y: 0, scale: 1 }}
             viewport={{ once: true }}
@@ -168,7 +171,7 @@ function RelationshipCounter({ reduced }) {
 
           {/* Days */}
           <div className="flex flex-col items-center">
-            <motion.span
+            <m.span
               key={duration.days}
               initial={reduced ? false : { opacity: 0.5, y: 4 }}
               animate={{ opacity: 1, y: 0 }}
@@ -176,7 +179,7 @@ function RelationshipCounter({ reduced }) {
               className="font-serif text-5xl leading-none tracking-tight text-[#4A2333] sm:text-6xl"
             >
               {String(duration.days).padStart(2, '0')}
-            </motion.span>
+            </m.span>
 
             <span className="mt-2 text-[10px] tracking-[0.2em] text-[#947b69]">
               DAYS TOGETHER
@@ -193,7 +196,7 @@ function RelationshipCounter({ reduced }) {
               ].map((item, index) => (
                 <div key={item.label} className="flex items-center gap-3 sm:gap-7">
                   <div className="flex min-w-[42px] flex-col items-center">
-                    <motion.span
+                    <m.span
                       key={item.value}
                       initial={reduced ? false : { opacity: 0.5, y: 3 }}
                       animate={{ opacity: 1, y: 0 }}
@@ -201,7 +204,7 @@ function RelationshipCounter({ reduced }) {
                       className="font-serif text-2xl tabular-nums leading-none text-[#765b50] sm:text-3xl"
                     >
                       {String(item.value).padStart(2, '0')}
-                    </motion.span>
+                    </m.span>
 
                     <span className="mt-2 text-[9px] tracking-[0.15em] text-[#a28d7a]">
                       {item.label}
@@ -223,14 +226,14 @@ function RelationshipCounter({ reduced }) {
           </p>
         </div>
       </div>
-    </motion.div>
+    </m.div>
   )
 }
 
 function StoryHeader({ story, reduced }) {
   return (
     <div className="mx-auto w-full max-w-xl text-center" dir="rtl">
-      <motion.h2
+      <m.h2
         initial={reduced ? false : { opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -238,7 +241,7 @@ function StoryHeader({ story, reduced }) {
         className="serif-display text-[2.6rem] leading-[1.15] text-ink sm:text-6xl lg:text-7xl"
       >
         <span className="relative inline-block px-2">
-          <motion.span
+          <m.span
             aria-hidden="true"
             className="absolute inset-x-0 bottom-[0.34em] h-[0.26em] origin-right bg-[#d6a9ab]/55"
             initial={reduced ? false : { scaleX: 0 }}
@@ -254,9 +257,9 @@ function StoryHeader({ story, reduced }) {
             من وقتها وإحنا سوا
           </span>
         </span>
-      </motion.h2>
+      </m.h2>
 
-      <motion.p
+      <m.p
         initial={reduced ? false : { opacity: 0, y: 14 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -268,7 +271,7 @@ function StoryHeader({ story, reduced }) {
         className="mx-auto mt-3 max-w-xs text-[15px] leading-[1.8] text-[#52443a] sm:max-w-sm sm:text-lg"
       >
         وكل يوم عم يضيف حكاية جديدة لحكايتنا.
-      </motion.p>
+      </m.p>
 
       <div className="mt-6 w-full sm:mt-7">
         <svg
@@ -314,7 +317,7 @@ export default function Story({ story }) {
       <RelationshipCounter reduced={reduced} />
 
       {/* Original section footer */}
-      <motion.div
+      <m.div
         initial={reduced ? false : { opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -333,7 +336,7 @@ export default function Story({ story }) {
         <p className="serif-display text-center text-3xl leading-relaxed text-ink-soft sm:text-4xl">
           {story.closing || 'وكل هاد... ولسّا أحلى الأيام جايّة.'}
         </p>
-      </motion.div>
+      </m.div>
     </SectionWrapper>
   )
 }

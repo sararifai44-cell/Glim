@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { EASE, viewportOnce } from '../utils/motion'
 import SectionWrapper from './SectionWrapper'
 import MusicPlayer from './MusicPlayer'
@@ -23,7 +23,7 @@ export default function Music({ music }) {
       <div className="relative mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-14">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
           {/* Vinyl record cover */}
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={viewportOnce}
@@ -39,7 +39,7 @@ export default function Music({ music }) {
 
             {/* Outer ivory/gold rim */}
             <div className="relative aspect-square rounded-full border-[8px] border-ivory/90 bg-[#1b1412] p-2 shadow-[0_36px_70px_-28px_rgba(0,0,0,0.65)]">
-              <motion.div
+              <m.div
                 animate={{ rotate: isPlaying ? 360 : 0 }}
                 transition={
                   isPlaying
@@ -61,6 +61,10 @@ export default function Music({ music }) {
                 <img
                   src={music.cover}
                   alt={englishTitle}
+                  width={768}
+                  height={768}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover opacity-95"
                 />
 
@@ -68,12 +72,12 @@ export default function Music({ music }) {
                 <div className="absolute left-1/2 top-1/2 z-20 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-gold/60 bg-wine shadow-inner">
                   <span className="h-3.5 w-3.5 rounded-full border-2 border-gold/80 bg-ivory" />
                 </div>
-              </motion.div>
+              </m.div>
             </div>
-          </motion.div>
+          </m.div>
 
           {/* Player column */}
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={viewportOnce}
@@ -112,7 +116,7 @@ export default function Music({ music }) {
             <MusicPlayer music={music} onPlayChange={setIsPlaying} />
 
            
-          </motion.div>
+          </m.div>
         </div>
       </div>
     </SectionWrapper>

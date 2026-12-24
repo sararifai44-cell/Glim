@@ -76,7 +76,9 @@ export const giftData = {
       "لأن في أيام ما لازم تمرّ متل غيرها، حضرتلك هالمساحة لنرجع نعيش أحلى لحظاتنا ونحتفل فيها.",
 
     scrollLabel: "خلينا نتذكر",
-    portrait: "/images/Sunset Overlook Together.png",
+    portrait: "/images/sunset-overlook.webp",
+    // Responsive sources for the hero photo (phones get the smaller file).
+    portraitSrcSet: "/images/sunset-overlook-720.webp 720w, /images/sunset-overlook.webp 1116w",
     portraitAlt: "أضوية دافية على الغروب",
     detail: "/images/04-heart-shadow.jpg",
     detailAlt: "بتلات ع ورق كريمي",
@@ -111,21 +113,21 @@ export const giftData = {
     // Supported: 'portrait' | 'landscape' | 'square' | 'tall'
     images: [
       {
-        src: "/images/02-birthday-cake.jpg",
+        src: "/images/gallery-cake.webp",
         ratio: "portrait",
         caption: "الليلة اللي ضيّعنا فيها الوقت",
         alt: "أضوية ليلية",
       },
 
       {
-        src: "/images/Sunset Overlook Together.png",
+        src: "/images/sunset-overlook.webp",
         ratio: "landscape",
         caption: "الساحل، قبل ما الشمس تغيب بشوي",
         alt: "ساحل ذهبي",
       },
 
       {
-        src: "/images/06-for-you-flowers.jpg",
+        src: "/images/gallery-flowers.webp",
         ratio: "tall",
         caption: "صباحات الكتان",
         alt: "طيّات كتان ناعمة",
@@ -273,7 +275,7 @@ export const giftData = {
   /* ── H. Music ───────────────────────────────────────────────── */
   music: {
     src: "/audio/our-song.wav", // local file or https URL
-    cover: "/images/Gemini_Generated_Image_1fda523d96cf4599.jpeg",
+    cover: "/images/music-cover.webp",
     startAt: 0, // seconds — never autoplays
     eyebrow: "الموسيقى",
   },
@@ -333,11 +335,11 @@ export const giftData = {
     message: ["عملت كل هالشي لأني ما قدرت احطّنا بكرت. في شي كتير كبير."],
     images: [
       {
-        src: "/images/Gemini_Generated_Image_6fe10e17cfac6740.jpeg",
+        src: "/images/final-1.webp",
         alt: "ساحل ذهبي",
       },
       {
-        src: "/images/Gemini_Generated_Image_48640fd0dfc37939.jpeg",
+        src: "/images/final-2.webp",
         alt: "بتلات ع ورق",
       },
     ],

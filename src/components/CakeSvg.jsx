@@ -135,7 +135,7 @@ function CakeDecor({ c }) {
  * Plain SVG gradients keep crisp edges at any size.
  * `blown[i] === true` puts candle i out (flame → smoke).
  */
-export default function CakeSvg({ candles = 5, colors, blown = [] }) {
+export default function CakeSvg({ candles = 5, colors, blown = [], active = true }) {
   const count = Math.max(1, Math.min(12, Number(candles) || 5))
   const anchors = candleAnchors(count)
   const litCount = anchors.filter((_, i) => !blown[i]).length
@@ -162,6 +162,7 @@ export default function CakeSvg({ candles = 5, colors, blown = [] }) {
           colors={colors}
           lit={!blown[i]}
           delay={i * 0.18}
+          active={active}
         />
       ))}
       {litCount > 0 && (

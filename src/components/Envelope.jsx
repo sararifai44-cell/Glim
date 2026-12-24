@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 
 /**
  * The gift envelope: wax-sealed flap that folds back, a photo card that
@@ -6,7 +6,7 @@ import { motion } from 'framer-motion'
  */
 export default function Envelope({ coverImage, coverAlt, sealLetter, signatureText, open }) {
   return (
-    <motion.div
+    <m.div
       className="preserve-3d relative mx-auto aspect-[4/5] w-full"
       animate={open ? { y: -14 } : { y: [0, -6, 0] }}
       transition={open ? { duration: 0.8, ease: [0.22, 1, 0.36, 1] } : { duration: 5, repeat: Infinity, ease: 'easeInOut' }}
@@ -15,7 +15,7 @@ export default function Envelope({ coverImage, coverAlt, sealLetter, signatureTe
       <div className="absolute inset-0 rounded-[8px] bg-[#e9dccb] shadow-[0_40px_60px_-30px_rgba(44,26,23,0.45)]" />
 
       {/* flap (folds back on X axis) */}
-      <motion.div
+      <m.div
         className="preserve-3d absolute left-0 top-0 z-20 w-full origin-top"
         animate={open ? { rotateX: -175 } : { rotateX: 0 }}
         transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1], delay: open ? 0.15 : 0 }}
@@ -27,24 +27,24 @@ export default function Envelope({ coverImage, coverAlt, sealLetter, signatureTe
             background: 'linear-gradient(180deg, #d9c6ae 0%, #cbb398 100%)',
           }}
         >
-          <motion.div
+          <m.div
             className="absolute left-1/2 top-[56%] flex h-14 w-14 -translate-x-1/2 items-center justify-center rounded-full bg-wine font-serif text-2xl italic text-ivory shadow-[0_6px_14px_rgba(44,26,23,0.4)]"
             animate={open ? { scale: 0, opacity: 0 } : { scale: 1, opacity: 1 }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           >
             {sealLetter}
-          </motion.div>
+          </m.div>
         </div>
-      </motion.div>
+      </m.div>
 
       {/* card sliding out */}
-      <motion.div
+      <m.div
         className="absolute inset-x-6 top-8 z-10 overflow-hidden rounded-[4px] bg-ivory shadow-[0_16px_30px_-14px_rgba(44,26,23,0.4)]"
         animate={open ? { y: -86, rotate: -2 } : { y: 12, rotate: 0 }}
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: open ? 0.55 : 0 }}
       >
         <img src={coverImage} alt={coverAlt} className="aspect-[4/5] w-full object-cover" />
-      </motion.div>
+      </m.div>
 
       {/* envelope front pocket */}
       <div
@@ -64,13 +64,13 @@ export default function Envelope({ coverImage, coverAlt, sealLetter, signatureTe
       />
 
       {/* signature on the pocket */}
-      <motion.p
+      <m.p
         className="absolute bottom-5 left-1/2 z-40 w-full -translate-x-1/2 px-4 text-center font-serif text-lg italic text-ink-soft/80"
         animate={open ? { opacity: 0 } : { opacity: 1 }}
         transition={{ duration: 0.4 }}
       >
         {signatureText}
-      </motion.p>
-    </motion.div>
+      </m.p>
+    </m.div>
   )
 }

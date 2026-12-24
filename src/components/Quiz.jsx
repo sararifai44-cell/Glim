@@ -1,8 +1,9 @@
 
 import { useMemo, useState, useEffect } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { Heart, Star } from 'lucide-react'
 import SectionWrapper, { SectionHeading } from './SectionWrapper'
+import { useOnScreen } from '../hooks/useOnScreen'
 import QuizCard from './QuizCard'
 import QuizResult from './QuizResult'
 
@@ -19,8 +20,11 @@ function pickResult(results, percent) {
 
 /** Decorative shapes scattered in the background — all from the site theme. */
 function Backdrop() {
+  // Idle loops only run while the quiz is on screen.
+  const [ref, onScreen] = useOnScreen()
+  const loop = onScreen
   return (
-    <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+    <div ref={ref} aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
       {/* Warm colour washes */}
       <div className="absolute -left-24 top-10 h-80 w-80 rounded-full bg-rose-soft/40 blur-3xl" />
       <div className="absolute -right-24 bottom-10 h-96 w-96 rounded-full bg-gold/15 blur-3xl" />
@@ -34,15 +38,15 @@ function Backdrop() {
         { l: '88%', t: '78%', s: 24, d: 0.3 },
         { l: '48%', t: '8%', s: 14, d: 0.8 },
       ].map((h, i) => (
-        <motion.span
+        <m.span
           key={`h-${i}`}
           className="absolute text-rose/30"
           style={{ left: h.l, top: h.t }}
-          animate={{ y: [0, -16, 0], rotate: [-14, 14, -14] }}
+          animate={loop ? { y: [0, -16, 0], rotate: [-14, 14, -14] } : undefined}
           transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: h.d }}
         >
           <Heart size={h.s} className="fill-current" />
-        </motion.span>
+        </m.span>
       ))}
 
       {/* Twinkling stars */}
@@ -51,15 +55,15 @@ function Backdrop() {
         { l: '92%', t: '54%', s: 16, d: 0.9 },
         { l: '78%', t: '10%', s: 22, d: 0.5 },
       ].map((s, i) => (
-        <motion.span
+        <m.span
           key={`s-${i}`}
           className="absolute text-gold/40"
           style={{ left: s.l, top: s.t }}
-          animate={{ rotate: [0, 35, 0], scale: [1, 1.2, 1] }}
+          animate={loop ? { rotate: [0, 35, 0], scale: [1, 1.2, 1] } : undefined}
           transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut', delay: s.d }}
         >
           <Star size={s.s} className="fill-current" />
-        </motion.span>
+        </m.span>
       ))}
     </div>
   )
@@ -76,6 +80,7 @@ export default function Quiz({ quiz }) {
 
 function QuizContent({ quiz }) {
   const questions = quiz.questions
+  const [catRef, catOnScreen] = useOnScreen({ rootMargin: '80px' })
 
   const [step, setStep] = useState(0)
   const [picked, setPicked] = useState(null)
@@ -146,32 +151,35 @@ function QuizContent({ quiz }) {
         />
 
         {/* Centered title with cat on the opposite side */}
-        <div className="relative mt-5 w-full max-w-[680px]">
+        <div ref={catRef} className="relative mt-5 w-full max-w-[680px]">
 
           {/* Cat meme — left side */}
-          <motion.div
+          <m.div
             initial={{ opacity: 0, x: -18, rotate: -5, scale: 0.9 }}
             whileInView={{ opacity: 1, x: 0, rotate: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             className="absolute left-0 top-1/2 z-10 w-[76px] -translate-y-1/2 sm:w-[108px] lg:w-[120px]"
           >
-            <motion.img
-              src="/images/quiz-cat.png"
+            <m.img
+              src="/images/quiz-cat.webp"
               alt="A cat carefully reading the quiz"
+              width={360}
+              height={295}
               loading="lazy"
+              decoding="async"
               className="h-auto w-full object-contain"
-              animate={{ y: [0, -4, 0] }}
+              animate={catOnScreen ? { y: [0, -4, 0] } : undefined}
               transition={{
                 duration: 4,
                 repeat: Infinity,
                 ease: 'easeInOut',
               }}
             />
-          </motion.div>
+          </m.div>
 
           {/* Title */}
-          <motion.h2
+          <m.h2
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.5 }}
@@ -179,12 +187,12 @@ function QuizContent({ quiz }) {
             className="serif-display mx-auto max-w-[500px] px-16 text-center text-[2.25rem] leading-[1.35] text-ink [text-wrap:balance] sm:px-24 sm:text-[3.1rem] lg:text-[3.4rem]"
           >
             {quiz.title}
-          </motion.h2>
+          </m.h2>
         </div>
 
         {/* Subtitle */}
         {quiz.subtitle && (
-          <motion.p
+          <m.p
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.5 }}
@@ -192,11 +200,11 @@ function QuizContent({ quiz }) {
             className="mt-3 max-w-[520px] px-5 text-center font-serif text-base leading-relaxed text-ink-soft sm:mt-4 sm:text-lg"
           >
             {quiz.subtitle}
-          </motion.p>
+          </m.p>
         )}
 
         {/* Ornament between heading and card */}
-        <motion.div
+        <m.div
           aria-hidden="true"
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
@@ -205,14 +213,14 @@ function QuizContent({ quiz }) {
           className="mt-10 flex items-center gap-3 text-gold"
         >
           <span className="h-px w-14 bg-current opacity-40" />
-          <motion.span
+          <m.span
             animate={{ scale: [1, 1.25, 1], rotate: [0, 15, 0] }}
             transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut' }}
           >
             <Heart size={16} className="fill-rose text-rose" />
-          </motion.span>
+          </m.span>
           <span className="h-px w-14 bg-current opacity-40" />
-        </motion.div>
+        </m.div>
 
         {/* Quiz card */}
         <div className="relative mt-10 w-full">

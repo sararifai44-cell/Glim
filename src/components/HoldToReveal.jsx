@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Heart } from 'lucide-react'
 import { EASE } from '../utils/motion'
 import { useReducedMotion } from '../hooks/useReducedMotion'
+import { useOnScreen } from '../hooks/useOnScreen'
 
 const HOLD_MS = 1400
 
@@ -74,8 +75,11 @@ export default function HoldToReveal({ surprise }) {
   const R = 42
   const C = 2 * Math.PI * R
 
+  // The pulse only runs while the seal is on screen.
+  const [rootRef, onScreen] = useOnScreen()
+
   return (
-    <div className="relative mx-auto flex max-w-md flex-col items-center text-center">
+    <div ref={rootRef} className="relative mx-auto flex max-w-md flex-col items-center text-center">
       {!revealed ? (
         <>
           <p className="eyebrow text-gold">{surprise.prompt}</p>
@@ -105,31 +109,37 @@ export default function HoldToReveal({ surprise }) {
                 strokeDashoffset={C * (1 - progress)}
               />
             </svg>
-            <motion.span
-              animate={holding ? { scale: 0.92 } : { scale: [1, 1.06, 1] }}
+            <m.span
+              animate={
+                holding
+                  ? { scale: 0.92 }
+                  : onScreen
+                    ? { scale: [1, 1.06, 1] }
+                    : undefined
+              }
               transition={holding ? { duration: 0.25 } : { duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
               className="flex h-20 w-20 items-center justify-center rounded-full bg-ivory text-rose shadow-[0_14px_28px_-16px_rgba(90,31,46,0.5)]"
             >
               <Heart size={26} strokeWidth={1.5} fill={holding ? 'currentColor' : 'none'} />
-            </motion.span>
+            </m.span>
           </button>
           <p className="mt-5 font-serif text-lg italic text-ink-soft">{surprise.holdLabel}</p>
         </>
       ) : (
-        <motion.div
+        <m.div
           initial={{ opacity: 0, scale: 0.94, y: 16 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.7, ease: EASE }}
           className="flex flex-col items-center"
         >
-          <motion.span
+          <m.span
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
             transition={{ type: 'spring', stiffness: 220, damping: 14, delay: 0.1 }}
             className="flex h-14 w-14 items-center justify-center rounded-full bg-rose text-ivory shadow-[0_12px_24px_-14px_rgba(90,31,46,0.6)]"
           >
             <Heart size={22} strokeWidth={1.5} fill="currentColor" />
-          </motion.span>
+          </m.span>
           <h3 className="serif-display mt-6 text-4xl text-ink sm:text-5xl">{surprise.revealTitle}</h3>
           <p className="mt-5 max-w-sm font-serif text-xl italic leading-snug text-wine sm:text-2xl">
             {surprise.revealMessage}
@@ -141,7 +151,7 @@ export default function HoldToReveal({ surprise }) {
           >
             {surprise.doneLabel}
           </button>
-        </motion.div>
+        </m.div>
       )}
     </div>
   )

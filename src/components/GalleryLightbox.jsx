@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
 import { EASE } from '../utils/motion'
 import { useLockBodyScroll } from '../hooks/useLockBodyScroll'
@@ -23,7 +23,7 @@ export default function GalleryLightbox({ images, index, onClose, onStep }) {
     'absolute top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-ivory/20 text-ivory transition-colors hover:bg-ivory/10'
 
   return (
-    <motion.div
+    <m.div
       className="fixed inset-0 z-[75] flex flex-col items-center justify-center bg-wine/95 px-4 py-6 backdrop-blur-sm"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -50,7 +50,7 @@ export default function GalleryLightbox({ images, index, onClose, onStep }) {
       </button>
 
       <AnimatePresence mode="wait">
-        <motion.figure
+        <m.figure
           key={current.src}
           className="flex max-h-full w-full max-w-4xl flex-col items-center"
           initial={{ opacity: 0, scale: 0.97 }}
@@ -69,8 +69,8 @@ export default function GalleryLightbox({ images, index, onClose, onStep }) {
               {String(index + 1).padStart(2, '0')} / {String(images.length).padStart(2, '0')}
             </p>
           </figcaption>
-        </motion.figure>
+        </m.figure>
       </AnimatePresence>
-    </motion.div>
+    </m.div>
   )
 }

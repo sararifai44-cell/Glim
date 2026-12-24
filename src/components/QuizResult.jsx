@@ -1,8 +1,9 @@
 
 import { useMemo } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { RotateCcw, Heart } from 'lucide-react'
 import { EASE } from '../utils/motion'
+import { useOnScreen } from '../hooks/useOnScreen'
 
 // Pastel heart palette pulled from the site theme — soft & varied.
 const HEART_COLORS = [
@@ -29,7 +30,7 @@ function ScoreRing({ percent }) {
         strokeOpacity="0.45"
         strokeWidth="3"
       />
-      <motion.circle
+      <m.circle
         cx="80"
         cy="80"
         r={r}
@@ -60,21 +61,26 @@ function FloatingHearts() {
       })),
     [],
   )
+  const [ref, onScreen] = useOnScreen()
 
   return (
-    <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+    <div ref={ref} aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
       {drops.map((d, i) => (
-        <motion.span
+        <m.span
           key={i}
           className="absolute bottom-[-8%]"
           style={{ left: d.left, color: d.color }}
           initial={{ opacity: 0 }}
-          animate={{
-            y: ['0%', '-115%'],
-            x: [0, d.drift, 0],
-            rotate: [0, 18, -12, 0],
-            opacity: [0, 0.42, 0.34, 0],
-          }}
+          animate={
+            onScreen
+              ? {
+                  y: ['0%', '-115%'],
+                  x: [0, d.drift, 0],
+                  rotate: [0, 18, -12, 0],
+                  opacity: [0, 0.42, 0.34, 0],
+                }
+              : undefined
+          }
           transition={{
             duration: d.duration,
             delay: d.delay,
@@ -84,7 +90,7 @@ function FloatingHearts() {
           }}
         >
           <Heart size={d.size} className="fill-current" />
-        </motion.span>
+        </m.span>
       ))}
     </div>
   )
@@ -95,7 +101,7 @@ export default function QuizResult({ score, total, result, onRestart, labels }) 
   const percent = total ? Math.round((score / total) * 100) : 0
 
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 40, scale: 0.95 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       exit={{ opacity: 0, y: -20 }}
@@ -110,20 +116,20 @@ export default function QuizResult({ score, total, result, onRestart, labels }) 
 
       <div className="relative px-6 py-12 text-center sm:px-12 sm:py-16">
         {/* Eyebrow */}
-        <motion.p
+        <m.p
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1, duration: 0.5, ease: EASE }}
           className="font-serif text-base text-gold"
         >
           {labels?.eyebrow ?? 'علامتك النهائية'}
-        </motion.p>
+        </m.p>
 
         {/* Big score with ring */}
         <div className="relative mx-auto mt-6 flex h-44 w-44 items-center justify-center sm:h-52 sm:w-52">
           <ScoreRing percent={percent} />
 
-          <motion.div
+          <m.div
             initial={{ opacity: 0, scale: 0.7 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.25, type: 'spring', stiffness: 160, damping: 13 }}
@@ -136,13 +142,13 @@ export default function QuizResult({ score, total, result, onRestart, labels }) 
               {percent}
               <span className="text-3xl text-rose sm:text-4xl">%</span>
             </span>
-          </motion.div>
+          </m.div>
         </div>
 
         {/* Correct answers as little hearts */}
         <div className="relative mt-6 flex items-center justify-center gap-2">
           {Array.from({ length: total }, (_, i) => (
-            <motion.span
+            <m.span
               key={i}
               initial={{ opacity: 0, scale: 0, rotate: -30 }}
               animate={{ opacity: 1, scale: 1, rotate: 0 }}
@@ -159,21 +165,21 @@ export default function QuizResult({ score, total, result, onRestart, labels }) 
                   i < score ? 'fill-rose text-rose' : 'fill-none text-rose-soft'
                 }
               />
-            </motion.span>
+            </m.span>
           ))}
         </div>
 
-        <motion.p
+        <m.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.62 }}
           className="relative mt-2 text-xs text-ink-soft/70"
         >
           {labels?.score ?? 'إجابات صح'}: <span className="ltr">{score} / {total}</span>
-        </motion.p>
+        </m.p>
 
         {/* Divider */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, scaleX: 0 }}
           animate={{ opacity: 1, scaleX: 1 }}
           transition={{ delay: 0.7, duration: 0.6, ease: EASE }}
@@ -183,29 +189,29 @@ export default function QuizResult({ score, total, result, onRestart, labels }) 
           <span className="h-px w-12 bg-current" />
           <Heart size={11} className="fill-current" />
           <span className="h-px w-12 bg-current" />
-        </motion.div>
+        </m.div>
 
         {/* Title + message */}
-        <motion.h3
+        <m.h3
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.75, duration: 0.6, ease: EASE }}
           className="serif-display relative mt-6 text-4xl leading-tight text-ink [text-wrap:balance] sm:text-5xl"
         >
           {result.title}
-        </motion.h3>
+        </m.h3>
 
-        <motion.p
+        <m.p
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.85 }}
           className="relative mx-auto mt-3 max-w-sm font-serif text-lg leading-relaxed text-ink-soft [text-wrap:balance]"
         >
           {result.message}
-        </motion.p>
+        </m.p>
 
         {/* Restart */}
-        <motion.button
+        <m.button
           type="button"
           onClick={onRestart}
           initial={{ opacity: 0, y: 12 }}
@@ -217,8 +223,8 @@ export default function QuizResult({ score, total, result, onRestart, labels }) 
         >
           <RotateCcw size={15} strokeWidth={2} />
           {labels?.restart ?? 'جربي تاني'}
-        </motion.button>
+        </m.button>
       </div>
-    </motion.div>
+    </m.div>
   )
 }

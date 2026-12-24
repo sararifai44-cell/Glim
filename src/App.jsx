@@ -1,19 +1,32 @@
 
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react'
+import { LazyMotion, domAnimation } from 'framer-motion'
 import { giftData } from './data/giftData'
 
 import IntroScreen from './components/IntroScreen'
 import Navigation from './components/Navigation'
 import Hero from './components/Hero'
-import Story from './components/Story'
-import Gallery from './components/Gallery'
-import Letters from './components/Letters'
-import Quiz from './components/Quiz'
-import Music from './components/Music'
-import BirthdayCakeSurprise from './components/BirthdayCakeSurprise'
-import Final from './components/Final'
 
 import { SectionDivider } from './components/SectionWrapper'
+
+/* Below-the-fold chapters are code-split so the first paint only ships the
+   intro + hero. Each chunk is fetched when the page is idle (or on demand),
+   so scrolling into a section never waits for it. */
+const loadStory = () => import('./components/Story')
+const loadGallery = () => import('./components/Gallery')
+const loadLetters = () => import('./components/Letters')
+const loadQuiz = () => import('./components/Quiz')
+const loadMusic = () => import('./components/Music')
+const loadBirthdayCake = () => import('./components/BirthdayCakeSurprise')
+const loadFinal = () => import('./components/Final')
+
+const Story = lazy(loadStory)
+const Gallery = lazy(loadGallery)
+const Letters = lazy(loadLetters)
+const Quiz = lazy(loadQuiz)
+const Music = lazy(loadMusic)
+const BirthdayCakeSurprise = lazy(loadBirthdayCake)
+const Final = lazy(loadFinal)
 
 function themeVars(theme) {
   return {
@@ -89,6 +102,47 @@ export default function App() {
     document.title = gift.siteTitle
   }, [gift.siteTitle])
 
+  /* Warm the code-split chapters while the browser is idle so the first
+     scroll into each section is instant (and never waits on the network). */
+  useEffect(() => {
+    const loaders = [
+      loadStory,
+      loadGallery,
+      loadLetters,
+      loadQuiz,
+      loadMusic,
+      loadBirthdayCake,
+      loadFinal,
+    ].filter((_, i) => {
+      const ids = ['story', 'gallery', 'letters', 'quiz', 'music', 'birthdayCake', 'final']
+      return gift.sections[ids[i]]
+    })
+
+    let cancelled = false
+    let timer = null
+
+    const warm = () => {
+      if (cancelled) return
+      loaders.forEach((load) => {
+        load().catch(() => {})
+      })
+    }
+
+    if (typeof window.requestIdleCallback === 'function') {
+      const id = window.requestIdleCallback(warm, { timeout: 2500 })
+      return () => {
+        cancelled = true
+        window.cancelIdleCallback?.(id)
+      }
+    }
+
+    timer = window.setTimeout(warm, 1200)
+    return () => {
+      cancelled = true
+      window.clearTimeout(timer)
+    }
+  }, [gift.sections])
+
   const handleReplay = useCallback(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }, [])
@@ -100,6 +154,7 @@ export default function App() {
   const has = (id) => Boolean(gift.sections[id])
 
   return (
+    <LazyMotion features={domAnimation}>
     <div
       className="grain relative min-h-screen bg-ivory"
       style={themeVars(gift.theme)}
@@ -119,40 +174,42 @@ export default function App() {
           />
         )}
 
-        {has('story') && <Story story={gift.story} />}
+        <Suspense fallback={null}>
+          {has('story') && <Story story={gift.story} />}
 
-        {has('gallery') && <Gallery gallery={gift.gallery} />}
+          {has('gallery') && <Gallery gallery={gift.gallery} />}
 
-        {has('letters') && <Letters letters={gift.letters} />}
+          {has('letters') && <Letters letters={gift.letters} />}
 
-        {has('quiz') && gift.quiz?.questions?.length > 0 && (
-          <Quiz quiz={gift.quiz} />
-        )}
+          {has('quiz') && gift.quiz?.questions?.length > 0 && (
+            <Quiz quiz={gift.quiz} />
+          )}
 
-        {has('quiz') && has('music') && (
-          <SectionDivider tone="cream" />
-        )}
+          {has('quiz') && has('music') && (
+            <SectionDivider tone="cream" />
+          )}
 
-        {has('music') && <Music music={gift.music} />}
+          {has('music') && <Music music={gift.music} />}
 
-        {has('birthdayCake') && (
-          <BirthdayCakeSurprise cake={gift.birthdayCake} />
-        )}
+          {has('birthdayCake') && (
+            <BirthdayCakeSurprise cake={gift.birthdayCake} />
+          )}
 
-        {has('birthdayCake') && has('final') && (
-          <SectionDivider tone="cream" />
-        )}
+          {has('birthdayCake') && has('final') && (
+            <SectionDivider tone="cream" />
+          )}
 
-        {has('final') && (
-          <Final
-            final={gift.final}
-            monogram={gift.navigation.monogram}
-            onReplay={handleReplay}
-            recipient={gift.recipient}
-            sender={gift.sender}
-            certificate={gift.certificate}
-          />
-        )}
+          {has('final') && (
+            <Final
+              final={gift.final}
+              monogram={gift.navigation.monogram}
+              onReplay={handleReplay}
+              recipient={gift.recipient}
+              sender={gift.sender}
+              certificate={gift.certificate}
+            />
+          )}
+        </Suspense>
       </main>
 
       <Navigation
@@ -169,5 +226,6 @@ export default function App() {
         />
       )}
     </div>
+    </LazyMotion>
   )
 }

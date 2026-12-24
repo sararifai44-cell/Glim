@@ -1,6 +1,6 @@
 
 import { useEffect, useRef, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import {
   LockKeyhole,
   LockKeyholeOpen,
@@ -119,7 +119,7 @@ export default function IntroScreen({ gift, onOpen }) {
   return (
     <AnimatePresence>
       {!isOpening || !reduced ? (
-        <motion.div
+        <m.div
           key="intro"
           dir="ltr"
           className="fixed inset-0 z-[80] flex items-center justify-center overflow-hidden bg-[#F8F6F2] px-5"
@@ -137,7 +137,7 @@ export default function IntroScreen({ gift, onOpen }) {
           {/* Background atmosphere */}
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_35%,rgba(255,255,255,0.95),transparent_75%)]" />
 
-          <motion.div
+          <m.div
             className="pointer-events-none absolute -left-24 top-0 h-72 w-72 rounded-full bg-[#DDA3A6]/15 blur-[90px]"
             animate={reduced ? {} : {
               x: [0, 25, -10, 0],
@@ -146,7 +146,7 @@ export default function IntroScreen({ gift, onOpen }) {
             transition={{ duration: 18, repeat: Infinity, ease: 'easeInOut' }}
           />
 
-          <motion.div
+          <m.div
             className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-[#B08D57]/10 blur-[100px]"
             animate={reduced ? {} : {
               x: [0, -20, 15, 0],
@@ -157,7 +157,7 @@ export default function IntroScreen({ gift, onOpen }) {
 
           {/* Floating hearts */}
           {!reduced && floatingHearts.map((heart, index) => (
-            <motion.div
+            <m.div
               key={`heart-${index}`}
               aria-hidden="true"
               className={`pointer-events-none absolute drop-shadow-[0_2px_6px_rgba(74,35,51,0.12)] ${heart.color}`}
@@ -185,12 +185,12 @@ export default function IntroScreen({ gift, onOpen }) {
                 fill={heart.filled ? 'currentColor' : 'none'}
                 strokeWidth={1.6}
               />
-            </motion.div>
+            </m.div>
           ))}
 
           {/* Floating stars */}
           {!reduced && floatingStars.map((star, index) => (
-            <motion.div
+            <m.div
               key={`star-${index}`}
               aria-hidden="true"
               className={`pointer-events-none absolute drop-shadow-[0_2px_6px_rgba(176,141,87,0.16)] ${star.color}`}
@@ -214,12 +214,12 @@ export default function IntroScreen({ gift, onOpen }) {
               }}
             >
               <Sparkles size={star.size} strokeWidth={1.6} />
-            </motion.div>
+            </m.div>
           ))}
 
           {/* Floating particles */}
           {!reduced && particles.map((particle, index) => (
-            <motion.div
+            <m.div
               key={index}
               className="pointer-events-none absolute rounded-full bg-[#B08D57]/35"
               style={{
@@ -243,7 +243,7 @@ export default function IntroScreen({ gift, onOpen }) {
           ))}
 
           {/* Main Card */}
-          <motion.div
+          <m.div
             className="relative z-10 w-full max-w-[390px]"
             initial={{ opacity: 0, y: 28, scale: 0.96 }}
             animate={
@@ -281,7 +281,7 @@ export default function IntroScreen({ gift, onOpen }) {
               <div className="flex min-h-[345px] flex-col items-center justify-center px-6 py-7 sm:min-h-[370px] sm:px-10 sm:py-8">
 
                 {/* Cat illustration with animated lock badge */}
-                <motion.div
+                <m.div
                   className="relative mb-4 flex h-[112px] w-[112px] items-center justify-center overflow-visible"
                   animate={
                     isOpening
@@ -302,15 +302,19 @@ export default function IntroScreen({ gift, onOpen }) {
                 >
                   <div className="h-full w-full overflow-hidden rounded-[24px]">
                     <img
-                      src="/images/intro-cat.png"
+                      src="/images/intro-cat.webp"
                       alt="A little cat holding a bouquet"
+                      width={360}
+                      height={315}
                       loading="eager"
+                      fetchPriority="high"
+                      decoding="async"
                       className="h-full w-full rounded-[24px] object-cover mix-blend-multiply"
                     />
                   </div>
 
                   {/* Small animated lock */}
-                  <motion.div
+                  <m.div
                     className="absolute -bottom-1 -right-2 flex h-9 w-9 items-center justify-center rounded-full border border-[#E5D8CC] bg-[#F8F3EC] text-[#4A2333] shadow-[0_3px_10px_rgba(74,35,51,0.12)]"
                     animate={
                       isOpening
@@ -321,27 +325,27 @@ export default function IntroScreen({ gift, onOpen }) {
                   >
                     <AnimatePresence mode="wait">
                       {isOpening ? (
-                        <motion.div
+                        <m.div
                           key="unlocked"
                           initial={{ opacity: 0, scale: 0.5, rotate: -20 }}
                           animate={{ opacity: 1, scale: 1, rotate: 0 }}
                           exit={{ opacity: 0 }}
                         >
                           <LockKeyholeOpen size={17} strokeWidth={1.7} />
-                        </motion.div>
+                        </m.div>
                       ) : (
-                        <motion.div
+                        <m.div
                           key="locked"
                           initial={{ opacity: 0 }}
                           animate={{ opacity: 1 }}
                           exit={{ opacity: 0, scale: 0.6 }}
                         >
                           <LockKeyhole size={17} strokeWidth={1.7} />
-                        </motion.div>
+                        </m.div>
                       )}
                     </AnimatePresence>
-                  </motion.div>
-                </motion.div>
+                  </m.div>
+                </m.div>
 
                 {/* Heading */}
                 <p className="font-serif text-[27px] italic leading-tight text-[#4A2333] sm:text-[30px]">
@@ -367,7 +371,7 @@ export default function IntroScreen({ gift, onOpen }) {
                     aria-hidden="true"
                   >
                     {Array.from({ length: 6 }).map((_, index) => (
-                      <motion.div
+                      <m.div
                         key={index}
                         animate={
                           error
@@ -402,17 +406,17 @@ export default function IntroScreen({ gift, onOpen }) {
                         `}
                       >
                         {code[index] ? (
-                          <motion.span
+                          <m.span
                             initial={{ opacity: 0, scale: 0.5 }}
                             animate={{ opacity: 1, scale: 1 }}
                             transition={{ duration: 0.2 }}
                           >
                             {code[index]}
-                          </motion.span>
+                          </m.span>
                         ) : (
                           <span className="h-[5px] w-[5px] rounded-full bg-[#D9C9C0]" />
                         )}
-                      </motion.div>
+                      </m.div>
                     ))}
                   </div>
 
@@ -435,7 +439,7 @@ export default function IntroScreen({ gift, onOpen }) {
                 <div className="mt-4 flex h-5 items-center justify-center">
                   <AnimatePresence mode="wait">
                     {error ? (
-                      <motion.p
+                      <m.p
                         key="error"
                         initial={{ opacity: 0, y: 5 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -443,16 +447,16 @@ export default function IntroScreen({ gift, onOpen }) {
                         className="text-[11px] text-[#A65B61]"
                       >
                         {intro.errorMessage || 'Not quite! Try again ❤️'}
-                      </motion.p>
+                      </m.p>
                     ) : isOpening ? (
-                      <motion.p
+                      <m.p
                         key="success"
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         className="text-[11px] text-[#4A2333]"
                       >
                         {intro.successMessage || 'You got it! ❤️'}
-                      </motion.p>
+                      </m.p>
                     ) : null}
                   </AnimatePresence>
                 </div>
@@ -461,7 +465,7 @@ export default function IntroScreen({ gift, onOpen }) {
                 <div className="mt-3 flex min-h-[25px] items-center justify-center">
                   <AnimatePresence mode="wait">
                     {showHint ? (
-                      <motion.div
+                      <m.div
                         key="hint"
                         initial={{ opacity: 0, y: 7 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -480,9 +484,9 @@ export default function IntroScreen({ gift, onOpen }) {
                         >
                           <X size={12} />
                         </button>
-                      </motion.div>
+                      </m.div>
                     ) : (
-                      <motion.button
+                      <m.button
                         key="hint-button"
                         type="button"
                         onClick={() => setShowHint(true)}
@@ -491,7 +495,7 @@ export default function IntroScreen({ gift, onOpen }) {
                       >
                         <CircleHelp size={12} strokeWidth={1.5} />
                         Need a hint?
-                      </motion.button>
+                      </m.button>
                     )}
                   </AnimatePresence>
                 </div>
@@ -504,16 +508,16 @@ export default function IntroScreen({ gift, onOpen }) {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </m.div>
 
           {/* Footer */}
-          <motion.p
+          <m.p
             className="absolute bottom-8 left-0 right-0 text-center text-[9px] tracking-[0.12em] text-[#796B61]/70"
             animate={{ opacity: isOpening ? 0 : 1 }}
           >
             MADE WITH LOVE · GLIM
-          </motion.p>
-        </motion.div>
+          </m.p>
+        </m.div>
       ) : null}
     </AnimatePresence>
   )

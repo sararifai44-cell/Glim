@@ -1,5 +1,5 @@
 
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { RotateCcw, Heart } from 'lucide-react'
 import { EASE, viewportSoft } from '../utils/motion'
 import SectionWrapper from './SectionWrapper'
@@ -12,7 +12,7 @@ function Polaroid({ img, index }) {
   const tilt = TILTS[index % TILTS.length]
 
   return (
-    <motion.figure
+    <m.figure
       initial={{ opacity: 0, y: 28, rotate: tilt * 2 }}
       whileInView={{ opacity: 1, y: 0, rotate: tilt }}
       whileHover={{ rotate: 0, y: -8, transition: { duration: 0.35 } }}
@@ -24,7 +24,10 @@ function Polaroid({ img, index }) {
         <img
           src={img.src}
           alt={img.alt}
+          width={800}
+          height={600}
           loading="lazy"
+          decoding="async"
           className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
         />
       </div>
@@ -34,7 +37,7 @@ function Polaroid({ img, index }) {
         aria-hidden="true"
         className="absolute -top-3 left-1/2 h-6 w-16 -translate-x-1/2 -rotate-3 bg-rose-soft/70 shadow-[0_2px_4px_rgba(44,26,23,0.1)]"
       />
-    </motion.figure>
+    </m.figure>
   )
 }
 
@@ -58,7 +61,7 @@ export default function Final({ final, monogram, onReplay }) {
 
       <div className="relative mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-14">
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-          <motion.h2
+          <m.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={viewportSoft}
@@ -66,10 +69,10 @@ export default function Final({ final, monogram, onReplay }) {
             className="serif-display text-[2.4rem] leading-tight text-ink sm:text-5xl lg:text-[4rem]"
           >
             {final.title}
-          </motion.h2>
+          </m.h2>
 
           {/* Heart divider */}
-          <motion.div
+          <m.div
             aria-hidden="true"
             initial={{ opacity: 0, scaleX: 0 }}
             whileInView={{ opacity: 1, scaleX: 1 }}
@@ -80,12 +83,12 @@ export default function Final({ final, monogram, onReplay }) {
             <span className="h-px w-14 bg-current" />
             <Heart size={12} className="fill-rose text-rose" />
             <span className="h-px w-14 bg-current" />
-          </motion.div>
+          </m.div>
 
           {/* Letter paragraphs */}
           <div className="mt-5 space-y-3.5">
             {paragraphs.map((p, i) => (
-              <motion.p
+              <m.p
                 key={i}
                 initial={{ opacity: 0, y: 14 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -94,7 +97,7 @@ export default function Final({ final, monogram, onReplay }) {
                 className="mx-auto max-w-xl font-serif text-lg leading-relaxed text-ink-soft sm:text-2xl"
               >
                 {p}
-              </motion.p>
+              </m.p>
             ))}
           </div>
         </div>
@@ -107,7 +110,7 @@ export default function Final({ final, monogram, onReplay }) {
         </div>
 
         {/* Luxurious English closing line */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={viewportSoft}
@@ -121,10 +124,10 @@ export default function Final({ final, monogram, onReplay }) {
           >
             “{closingQuote}”
           </p>
-        </motion.div>
+        </m.div>
 
         {/* Replay + footer */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={viewportSoft}
@@ -152,7 +155,7 @@ export default function Final({ final, monogram, onReplay }) {
             </div>
             <p className="eyebrow text-[0.56rem] text-ink-soft/60">{final.footerNote}</p>
           </div>
-        </motion.div>
+        </m.div>
       </div>
     </SectionWrapper>
   )
