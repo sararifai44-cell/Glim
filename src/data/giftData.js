@@ -78,7 +78,8 @@ export const giftData = {
     scrollLabel: "خلينا نتذكر",
     portrait: "/images/sunset-overlook.webp",
     // Responsive sources for the hero photo (phones get the smaller file).
-    portraitSrcSet: "/images/sunset-overlook-720.webp 720w, /images/sunset-overlook.webp 1116w",
+    portraitSrcSet:
+      "/images/sunset-overlook-720.webp 720w, /images/sunset-overlook.webp 1116w",
     portraitAlt: "أضوية دافية على الغروب",
     detail: "/images/04-heart-shadow.jpg",
     detailAlt: "بتلات ع ورق كريمي",
@@ -107,30 +108,28 @@ export const giftData = {
   /* ── D. Memory Gallery ──────────────────────────────────────── */
   gallery: {
     eyebrow: "الفصل الثاني",
-    title: "معرض صغير",
-    subtitle: "مجموعة مختارة من اللحظات اللي بضلّها بفولدر المفضل عندي.",
-    // Each image declares its own proportion for an editorial masonry.
-    // Supported: 'portrait' | 'landscape' | 'square' | 'tall'
+    title: "لحظات منّا",
+
     images: [
       {
         src: "/images/gallery-cake.webp",
         ratio: "portrait",
-        caption: "الليلة اللي ضيّعنا فيها الوقت",
-        alt: "أضوية ليلية",
+        caption: "ليلة حلوة بتشبهك",
+        alt: "كيكة عيد ميلاد مضاءة بالشموع",
       },
 
       {
         src: "/images/sunset-overlook.webp",
         ratio: "landscape",
-        caption: "الساحل، قبل ما الشمس تغيب بشوي",
-        alt: "ساحل ذهبي",
+        caption: "أحلى غروب كان معك",
+        alt: "شخصان يشاهدان الغروب معاً",
       },
 
       {
         src: "/images/gallery-flowers.webp",
         ratio: "tall",
-        caption: "صباحات الكتان",
-        alt: "طيّات كتان ناعمة",
+        caption: "لأنك بتستاهلي الورد",
+        alt: "باقة ورد حمراء",
       },
     ],
   },
@@ -138,31 +137,31 @@ export const giftData = {
   /* ── E. Personal Letters ────────────────────────────────────── */
   letters: {
     eyebrow: "الفصل الثالث",
-    title: "رسايل بحبّك توصلك",
-    subtitle: "شغلات حقيقية بحسّها، كتبتها لتضلّي عندك.",
+    title: "من قلبي لقلبك",
+    subtitle: "كلمات صغيرة، بس معناها كبير.",
     // `seal` is the short word/symbol printed on the wax seal
     items: [
       {
         label: "رسالة رقم ١",
         seal: "I",
-        subject: "عن الأيام العادية",
+        subject: "عن تفاصيلنا الصغيرة",
         date: "يوم ثلاثاء",
         paragraphs: [
-          "بدي تعرفي إن نسختي المفضلة منك هي العادية: نعسانة، شعرك مش معبّى، وعم تهمسي عند الغلاية.",
-          "كنت أتخيّل الحب شي صاخب. هلق بظنّ إنه هيك — ضو المطبخ شغّال، وفنجان قهوة تاني بدون ما تطلب.",
-          "شكراً إنك خليتي العادي شي يستاهل إنه يضل.",
+          "أحلى لحظاتي معك مو المناسبات الكبيرة، هي تفاصيلنا العادية.",
+          "ضحكتك، حكاياتك، وحتى أحاديثنا اللي ما إلها نهاية.",
+          "معك، أبسط الأيام بتصير ذكريات بحبها.",
         ],
         signature: "دايماً — د.",
       },
       {
         label: "رسالة رقم ٢",
         seal: "II",
-        subject: "عن كيف غيّرتِني",
+        subject: "عن وجودك بحياتي",
         date: "يوم أحد",
         paragraphs: [
-          "كنت حريص كتير ع وقتي. بعدين إنتِ إجيتي وخليتيني بدي أصرفه كله ع ضهرات هادية.",
-          "علّمتِني ضحك قبل ما جاوب، وإنه قول الشغلات الحلوة بصوت عالي بدل ما أفكرها بس.",
-          "إذا صرت إنسان ألطف، فهيدا بفضلِك.",
+          "من وقت ما عرفتك، في أشياء كتير حلوة تغيّرت فيني.",
+          "صرت أضحك أكتر، وأهتم بالتفاصيل أكتر.",
+          "وجودك بحياتي من أحلى الأشياء اللي صارت معي.",
         ],
         signature: "بكل قلبي — د.",
       },
@@ -207,17 +206,7 @@ export const giftData = {
         correct: 1,
         feedback: "«عادي» هي أخطر كلمة بالقاموس.",
       },
-      {
-        question: "لما أقول «اعملي اللي بدك ياه»، شو يعني؟",
-        options: [
-          "حرية كاملة",
-          "فخ اختبار ذكاء",
-          "اقتراح مبطّن",
-          "بس لا تختاري هداك الخيار",
-        ],
-        correct: 3,
-        feedback: "الجواب الآمن دايماً هو ترجع تسأل شو بتفضّل.",
-      },
+
       {
         question: "لما أكتب «أوكي» لحالها، بدون قلب ولا نقطة؟",
         options: [
@@ -229,17 +218,7 @@ export const giftData = {
         correct: 1,
         feedback: "النقطة لحالها بتغيّر المعنى ١٨٠ درجة.",
       },
-      {
-        question: "لما أقول «رح أجهز خلال ٥ دقايق»، كم بتكون بالواقع؟",
-        options: [
-          "٥ دقايق حرفياً",
-          "٢٠ دقيقة",
-          "٤٥ دقيقة مع تغيير اللوك مرتين",
-          "لسا ما فتحت الخزانة",
-        ],
-        correct: 2,
-        feedback: "هاد السؤال له معامل تصحيح تلقائي.",
-      },
+
       {
         question: "لما أسأل «شو بدنا ناكل اليوم؟» شو بتكون النية؟",
         options: [
@@ -299,7 +278,7 @@ export const giftData = {
       eyebrow: "رسالة صغيرة إلك",
       title: "كل سنة وانتي سالمة، {name}.",
       message:
-        "يا رب تكون هالسنة خفيفة ومليانة ضحك، ومضوية قد ما بيّنتِ الضو على أيامي.",
+        "بتمنى تضل ضحكتك حاضرة بكل أيامك، وتكون هالسنة أحلى من كل اللي قبلها",
     },
     replayLabel: "اطفيهم مرة تانية",
     doneLabel: "سكّري الرسالة",
@@ -332,7 +311,9 @@ export const giftData = {
   /* ── J. Final message ───────────────────────────────────────── */
   final: {
     title: "وهلّق صرنا هون.",
-    message: ["عملت كل هالشي لأني ما قدرت احطّنا بكرت. في شي كتير كبير."],
+    message: [
+      "يمكن ما بعرف عبّر عن كل شي بالحكي، بس حاولت أجمعلك هون شوي من كل شي حلو بيناتنا",
+    ],
     images: [
       {
         src: "/images/final-1.webp",

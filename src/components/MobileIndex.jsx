@@ -29,7 +29,7 @@ export default function MobileIndex({ sections, labels, monogram, active, onClos
           className="eyebrow flex h-11 items-center rounded-full border border-ink/10 px-4 text-ink"
           aria-label="اغلقي قائمة الفصول"
         >
-          سكّري
+       اغلاق
         </button>
       </div>
 
@@ -59,9 +59,7 @@ export default function MobileIndex({ sections, labels, monogram, active, onClos
         ))}
       </nav>
 
-      <p className="eyebrow text-center text-[0.6rem] text-ink-soft/60">
-        دوسي على فصل لتنطي لهونيك
-      </p>
+     
     </m.div>
   )
 }

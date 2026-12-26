@@ -1104,3 +1104,83 @@
 [2m7:42:12 PM[22m [36m[1m[vite][22m[39m server restarted.
 [2m8:16:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m_probe-base-desktop.json[22m
 [2m8:16:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m_opt.txt[22m
+[2m12:30:49 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:30:49 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:30:50 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:32:40 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:32:40 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/data/giftData.js[39m:313:2
+[33m  311|      colors: {
+  312|        frosting: "#f8f1e6", // top drip & pearls
+  313|        sponge: "#d9b48f", // cake body
+     |   ^
+  314|        filling: "#b98086", // raspberry layer
+  315|        plate: "#efe4d2", // porcelain plate[39m
+[2m12:32:42 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/data/giftData.js[39m:313:2
+[33m  311|      colors: {
+  312|        frosting: "#f8f1e6", // top drip & pearls
+  313|        sponge: "#d9b48f", // cake body
+     |   ^
+  314|        filling: "#b98086", // raspberry layer
+  315|        plate: "#efe4d2", // porcelain plate[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40777:14)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+[2m12:32:48 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:33:31 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:33:46 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:35:04 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:36:59 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:39:21 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:40:25 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:41:10 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\MobileIndex.jsx, /src/index.css[22m
+[2m12:41:26 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\dell\.cline\data\workspaces\chat\the-gift\src\components\MobileIndex.jsx, /src/index.css[22m
+[2m12:45:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:45:51 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/data/giftData.js[39m:1:1
+[33m  1  |  /* ═══════════════════════════════════════════════════════════════════
+     |  ^
+  2  |     GIFT CONFIGURATION — the only file you need to edit to create a
+  3  |     brand-new personalised gift. Nothing in the React components[39m
+[2m12:45:52 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/data/giftData.js[39m:1:1
+[33m  1  |  /* ═══════════════════════════════════════════════════════════════════
+     |  ^
+  2  |     GIFT CONFIGURATION — the only file you need to edit to create a
+  3  |     brand-new personalised gift. Nothing in the React components[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40777:14)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+[2m12:46:03 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m12:46:03 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/data/giftData.js[39m:1:1
+[33m  1  |  /* ═══════════════════════════════════════════════════════════════════
+     |  ^
+  2  |     GIFT CONFIGURATION — the only file you need to edit to create a
+  3  |     brand-new personalised gift. Nothing in the React components[39m
+[2m12:46:03 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/dell/.cline/data/workspaces/chat/the-gift/src/data/giftData.js[39m:1:1
+[33m  1  |  /* ═══════════════════════════════════════════════════════════════════
+     |  ^
+  2  |     GIFT CONFIGURATION — the only file you need to edit to create a
+  3  |     brand-new personalised gift. Nothing in the React components[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at TransformPluginContext.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40777:14)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/dell/.cline/data/workspaces/chat/the-gift/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+[2m12:46:16 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
