@@ -1,75 +1,119 @@
+
 import { useEffect, useRef, useState } from 'react'
 import { Pause, Play, RotateCcw, RotateCw } from 'lucide-react'
 
 const fmt = (s) => {
   if (!Number.isFinite(s) || s < 0) return '0:00'
+
   const m = Math.floor(s / 60)
   const sec = Math.floor(s % 60)
+
   return `${m}:${String(sec).padStart(2, '0')}`
 }
 
-/** Audio element + custom play/progress controls. Never autoplays. */
 export default function MusicPlayer({ music, onPlayChange }) {
   const audioRef = useRef(null)
+
   const [playing, setPlaying] = useState(false)
   const [time, setTime] = useState(music.startAt ?? 0)
   const [duration, setDuration] = useState(0)
+  const [error, setError] = useState('')
 
   const setPlayingState = (next) => {
     setPlaying(next)
     onPlayChange?.(next)
   }
 
+  // Reset audio when the source changes
   useEffect(() => {
     const audio = audioRef.current
     if (!audio) return
+
     audio.pause()
     setPlayingState(false)
     setTime(music.startAt ?? 0)
-    audio.currentTime = music.startAt ?? 0
+    setDuration(0)
+    setError('')
+
+    audio.currentTime = 0
+    audio.load()
+
+    return () => {
+      audio.pause()
+    }
   }, [music.src, music.startAt])
 
+  // Play / Pause
   const toggle = async () => {
     const audio = audioRef.current
     if (!audio) return
+
     if (playing) {
       audio.pause()
       return
     }
+
+    setError('')
+
     try {
       await audio.play()
-    } catch {
+    } catch (err) {
+      console.error('Audio playback error:', err)
+
       setPlayingState(false)
+      setError('تعذّر تشغيل الموسيقى. تأكدي من ملف الصوت.')
     }
   }
 
+  // Skip forward / backward
   const jump = (delta) => {
     const audio = audioRef.current
     if (!audio || !duration) return
-    const next = Math.min(duration, Math.max(0, (audio.currentTime || 0) + delta))
+
+    const next = Math.min(
+      duration,
+      Math.max(0, audio.currentTime + delta)
+    )
+
     audio.currentTime = next
     setTime(next)
   }
 
+  // Audio metadata loaded
   const onLoaded = () => {
     const audio = audioRef.current
     if (!audio) return
-    const dur = Number.isFinite(audio.duration) ? audio.duration : 0
+
+    const dur = Number.isFinite(audio.duration)
+      ? audio.duration
+      : 0
+
     setDuration(dur)
-    if (music.startAt) {
-      const start = Math.min(music.startAt, dur || music.startAt)
+
+    if (music.startAt && dur > 0) {
+      const start = Math.min(music.startAt, dur)
+
       audio.currentTime = start
       setTime(start)
     }
   }
 
-  // RTL: starts on the right (0%) and fills leftward.
+  // Seek timeline
   const onSeek = (e) => {
     const audio = audioRef.current
     if (!audio || !duration) return
+
     const rect = e.currentTarget.getBoundingClientRect()
-    const ratio = Math.min(1, Math.max(0, (rect.right - e.clientX) / rect.width))
+
+    if (!rect.width) return
+
+    const ratio = Math.min(
+      1,
+      Math.max(0, (rect.right - e.clientX) / rect.width)
+    )
+
     const next = ratio * duration
+
     audio.currentTime = next
     setTime(next)
   }
@@ -79,22 +123,40 @@ export default function MusicPlayer({ music, onPlayChange }) {
     if (e.key === 'ArrowRight') jump(-5)
   }
 
-  const progress = duration ? Math.min(100, (time / duration) * 100) : 0
+  const progress = duration
+    ? Math.min(100, (time / duration) * 100)
+    : 0
 
   return (
     <>
+      {/* Audio element */}
       <audio
         ref={audioRef}
         src={music.src}
         preload="metadata"
-        onPlay={() => setPlayingState(true)}
-        onPause={() => setPlayingState(false)}
-        onEnded={() => {
-          setPlayingState(false)
-          setTime(0)
+        loop
+        onPlay={() => {
+          setError('')
+          setPlayingState(true)
         }}
+        onPause={() => setPlayingState(false)}
         onLoadedMetadata={onLoaded}
-        onTimeUpdate={(e) => setTime(e.currentTarget.currentTime || 0)}
+        onDurationChange={onLoaded}
+        onTimeUpdate={(e) => {
+          setTime(e.currentTarget.currentTime || 0)
+        }}
+        onError={(e) => {
+          const audio = e.currentTarget
+
+          console.error('Audio loading error:', {
+            src: audio.currentSrc,
+            errorCode: audio.error?.code,
+            errorMessage: audio.error?.message,
+          })
+
+          setPlayingState(false)
+          setError('ما قدرنا نحمّل ملف الموسيقى. تحققي من مسار الملف.')
+        }}
       />
 
       {/* Timeline */}
@@ -112,10 +174,12 @@ export default function MusicPlayer({ music, onPlayChange }) {
           className="group relative h-6 cursor-pointer focus:outline-none"
         >
           <span className="absolute left-0 right-0 top-1/2 block h-[3px] -translate-y-1/2 rounded-full bg-ink/12" />
+
           <span
             className="absolute right-0 top-1/2 block h-[3px] -translate-y-1/2 rounded-full bg-gold transition-[width] duration-200 ease-linear"
             style={{ width: `${progress}%` }}
           />
+
           <span
             className="absolute top-1/2 block h-3.5 w-3.5 translate-x-1/2 -translate-y-1/2 rounded-full border border-gold/50 bg-wine shadow-[0_0_0_5px_rgba(176,141,87,0.18)] transition-transform duration-200 group-hover:scale-110"
             style={{ right: `${progress}%` }}
@@ -133,6 +197,8 @@ export default function MusicPlayer({ music, onPlayChange }) {
 
       {/* Controls */}
       <div className="mt-6 flex items-center justify-center gap-5 lg:justify-start">
+
+        {/* Backward */}
         <button
           type="button"
           onClick={() => jump(-10)}
@@ -142,6 +208,7 @@ export default function MusicPlayer({ music, onPlayChange }) {
           <RotateCcw size={16} strokeWidth={1.6} />
         </button>
 
+        {/* Play / Pause */}
         <button
           type="button"
           onClick={toggle}
@@ -160,6 +227,7 @@ export default function MusicPlayer({ music, onPlayChange }) {
           )}
         </button>
 
+        {/* Forward */}
         <button
           type="button"
           onClick={() => jump(10)}
@@ -169,6 +237,16 @@ export default function MusicPlayer({ music, onPlayChange }) {
           <RotateCw size={16} strokeWidth={1.6} />
         </button>
       </div>
+
+      {/* Error message */}
+      {error && (
+        <p
+          role="alert"
+          className="mt-4 text-center text-xs text-rose-soft"
+        >
+          {error}
+        </p>
+      )}
     </>
   )
 }
